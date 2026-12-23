@@ -229,7 +229,7 @@ A deeper pass through the December 4 status register, December 16 development su
 - StageDeck/Visualizer and Mini-Shop Player remain historical or component-level audio tooling references; no current canonical source or separate accepted workflow was established.
 - The ItemVista repository contains a synthetic-fixture PhotoReview UI package. It does not replace the private operational PhotoReview project or establish that the reported V3.2 deployed system can be reproduced from public source.
 
-The catalog now contains **89 records** including explicit candidate records. Counts include products and bounded app candidates; they do not represent 89 production-ready applications.
+The catalog now contains **90 records** including explicit candidate records. Counts include products and bounded app candidates; they do not represent 89 production-ready applications.
 
 ## Canonical product identity and registry crosswalk — 2026-12-23
 
@@ -240,3 +240,8 @@ The catalog now contains **89 records** including explicit candidate records. Co
 - Added explicit relationship edges for PhotoReview/ItemVista shared UI, AeroCoreOS shell/Continuum sibling products, Jumper/BytePad candidate lineage, EchoVerse Radio/Android platform consumption, AeroForge/AeroTrust planned signing integration, and the Lenora Voss source-authority discrepancy.
 - The Notion Projects database is the canonical portfolio registry. The live AVCC Application Library runtime is a separate operational registry and remains **NOT VERIFIED**. NXCore and NXCore-Mini were offline in Desktop Commander at the time of this audit. No live registry read/write, access grant, app activation, deployment, or production change was performed.
 - Expected result after Notion writes: 89 Type=Product records plus the existing Ascension Awaits Type=Project crosswalk; the catalog contains 90 product records including Messenger V6.
+
+
+## Incremental repository crosswalk correction — 2026-12-23
+
+CI identified that several newly referenced product repositories were not represented in the October 176-repository baseline. Added 13 verified repository metadata records to the repository catalog after checking GitHub repository metadata and, where available, default-branch README content. The repository catalog now contains 189 entries (176 historical baseline + 13 incremental additions); this is not a full current organization census. `AeroVista Command Center (AVCC)` maps to canonical source repository `ACOS`; the nonexistent `aerovista-command-center` repository reference was removed. Repositories without a root README are marked listing-only. Lenora Voss default-branch README remains a fictional character portfolio and does not prove the agent-team branch source authority.
