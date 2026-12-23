@@ -4,7 +4,7 @@
     "snapshot": "2026-12-23",
     "githubOwner": "aerovista-us",
     "repositoryCount": 176,
-    "productCount": 86,
+    "productCount": 89,
     "notionUrl": "https://app.notion.com/p/3f62a204d0c481e39d7ecec55dd67b48",
     "historicalCatalogDate": "2026-07-09T16:45:47Z",
     "historicalCatalogCount": 111,
@@ -24,7 +24,8 @@
       "This review is not a full runtime, customer-browser, entitlement, billing, or production deployment audit. Missing evidence remains an open gate, not an assumed pass.",
       "Second-pass straggler review (2026-12-23): cross-checked November 24 comprehensive systems audit, December 5 portfolio update, Notion project records, and accessible GitHub repositories/README files for app workstreams omitted from the first 90-day pass.",
       "Eight additional records added: MyDesk, AV-Setup, SPIN V2, PhotoReview, EchoVerse Radio, Lumina Card Studio, VCliq/Lenora Voss Agent Team, and AeroCoreOS Web Workspace Shell. Jumper is retained as a planning candidate pending source and product-boundary confirmation.",
-      "Internal services, source repositories and feature modules (e.g. Commerce API, Catalog Console, Work Orders, Account/Identity) are not duplicated as separate customer-facing products when already represented by a canonical product or platform record."
+      "Internal services, source repositories and feature modules (e.g. Commerce API, Catalog Console, Work Orders, Account/Identity) are not duplicated as separate customer-facing products when already represented by a canonical product or platform record.",
+      "Additional follow-up (2026-12-23): discovered ItemVista as a separate private inventory application sharing a reusable PhotoReview helper; added native EchoVerse Android Player/Android Auto and a low-confidence Token Vault candidate. PhotoReview and ItemVista are distinct applications with shared reusable UI, not duplicate products."
     ],
     "deploymentAuditDate": "2026-10-11",
     "runtimeProjects": 63,
@@ -724,6 +725,22 @@
       "collection": "EchoStories"
     },
     {
+      "id": "echoverse-android-player",
+      "name": "EchoVerse Android Player & Android Auto",
+      "family": "EchoVerse & EchoStories",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "summary": "Native Kotlin/Jetpack Compose Android companion with Media3 playback and Android Auto, offline downloads, queue recovery, voice search, playlists and Tailnet-only EchoVerse API access.",
+      "evidence": "Historical EchoVerse engineering records document package com.aerovista.echoverse v0.1.0, Kotlin/Compose, Hilt, Retrofit/OkHttp, Room, DataStore, Media3 MediaLibraryService, downloads and queue restoration. Backend tests 29/29, Android unit/emulator/build/lint/R8 checks reported passing, and Tailnet-only API/streaming verification recorded. Physical Samsung/DHU and parked vehicle testing remained deferred. Source is in the EchoVerse estate; no separate GitHub repository was confirmed in this pass. Reference: https://app.notion.com/p/3df2a204d0c481808e59d1aac43cfc18.",
+      "nextGate": "Reconcile canonical Android source and APK SHA; complete physical Samsung device and Android Auto/DHU acceptance, real offline playback, queue recovery after service restart, account/session revocation and analytics privacy review.",
+      "lastReviewed": "2026-12-23",
+      "notionUrl": "https://app.notion.com/p/3df2a204d0c481808e59d1aac43cfc18",
+      "repos": [],
+      "evidenceTier": "native app and backend validation reported; physical-device/Android Auto acceptance pending",
+      "composeProjects": [],
+      "collection": "Audio & Media Tools"
+    },
+    {
       "id": "echoverse-bytetag",
       "name": "EchoVerse ByteTag",
       "family": "EchoVerse & EchoStories",
@@ -962,6 +979,23 @@
       "evidenceTier": "source or historical evidence",
       "composeProjects": [],
       "collection": "Horizon Commerce"
+    },
+    {
+      "id": "itemvista",
+      "name": "ItemVista — Visual Inventory Intelligence",
+      "family": "Investigations & Security",
+      "lifecycle": "Planning",
+      "priority": "P1",
+      "summary": "Private, authenticated inventory workspace for visual item capture, inventory locations/movements, QR endpoints and bounded worker processing. PhotoReview helper is maintained as a separate reusable sub-application within the repository.",
+      "evidence": "2026-12-04 status register: isolated PostgreSQL and fixture auth/browser checks passed; ACOS registration PR #251 remained open draft, with production access and case migration not performed. Private GitHub README identifies V0.5 worker development checkpoint; app, manual visual review, inventory locations/movements and QR endpoints accepted in isolated fixture tests, while global export queue/download, AI identification and AVCC integration remain incomplete. Repo: https://github.com/aerovista-us/itemvista.",
+      "nextGate": "Complete scoped Account registration and real-account admission, global export/download, project/account isolation, durable worker recovery, backup/restore and case migration acceptance without moving private claim evidence into GitHub.",
+      "lastReviewed": "2026-12-23",
+      "repos": [
+        "itemvista"
+      ],
+      "evidenceTier": "isolated fixture tests; production admission and migration not performed",
+      "composeProjects": [],
+      "collection": "Evidence & OSINT"
     },
     {
       "id": "jumper-bytepad-derivative",
@@ -1238,11 +1272,12 @@
       "lifecycle": "Active",
       "priority": "P1",
       "summary": "Evidence-backed photographic inspection and fire-loss review workflow with project-scoped photo records, annotations, review queues and evidence history.",
-      "evidence": "2026-12-05 portfolio update reports PhotoReview V3.2 deployed with protected APIs, queues and evidence history; reviewer provisioning, duplicate/model reconciliation, valuation and insurer eligibility remained open. Public GitHub README currently describes a V0.1 local-first SQLite foundation and V0.2–V1.0 roadmap. This is a source/version discrepancy requiring reconciliation, not proof that V3.2 is reproducible from public main. Repo: https://github.com/aerovista-us/PhotoReview.",
+      "evidence": "2026-12-04 status register reports V3.2 deployed with ten queues, evidence history, stale-record/concurrency checks and protected APIs; reviewer accounts were not yet provisioned. The private itemvista repository README confirms a separate reusable photoreview browser UI with synthetic fixtures, while the legacy PhotoReview public repository README remains a V0.1 foundation. The V3.2 operational source is not proven to be reproducible from either public repository. Reconcile exact deployed SHA and source ownership. Repos: https://github.com/aerovista-us/PhotoReview and https://github.com/aerovista-us/itemvista.",
       "nextGate": "Identify the exact deployed V3.2 source/release SHA and reconcile it with public main; test reviewer roles, project isolation, revision conflicts, evidence history, backup/restore and claim/valuation decision controls.",
       "lastReviewed": "2026-12-23",
       "repos": [
-        "PhotoReview"
+        "PhotoReview",
+        "itemvista"
       ],
       "evidenceTier": "V3.2 deployment reported; public main documents V0.1 foundation; source drift unresolved",
       "composeProjects": [],
@@ -1509,6 +1544,21 @@
       "evidenceTier": "source or historical evidence",
       "composeProjects": [],
       "collection": "Vespera & Publications"
+    },
+    {
+      "id": "token-vault",
+      "name": "Token Vault — Local Credential Utility Candidate",
+      "family": "Investigations & Security",
+      "lifecycle": "Planning",
+      "priority": "P3",
+      "summary": "Local token-management demonstration intended to validate secure storage and import/export behavior. Retained as a candidate, not an approved credential-management service.",
+      "evidence": "2026-12-16 development summary identifies Token Vault as an active local demonstration and explicitly leaves secure storage and import/export behavior for validation. No dedicated canonical repository, independent security review or production acceptance surfaced in this pass.",
+      "nextGate": "Locate source and owner; establish threat model, OS-backed encryption, zero-plaintext persistence, redaction, safe import/export, backup and recovery tests. Do not store production tokens or secrets in a prototype.",
+      "lastReviewed": "2026-12-23",
+      "repos": [],
+      "evidenceTier": "local demonstration reported; security controls and source authority unverified",
+      "composeProjects": [],
+      "collection": "Evidence & OSINT"
     },
     {
       "id": "trustscope",
