@@ -186,3 +186,29 @@ The repository count (176), local-source folder count (76), Compose project coun
 
 The full product records remain in `data/catalog.js` and `data/catalog.json`. This report remains a dated decision-support snapshot; Notion Projects and canonical product repositories remain the authorities.
 
+## Second-pass app straggler reconciliation — 2026-12-23
+
+The follow-up pass reviewed the November 24 comprehensive systems audit, December 5 portfolio update, Notion product/project records and accessible GitHub repositories/README files. It identified **eight additional app/product records** omitted from the first 90-day update:
+
+| Product | Classification | Evidence boundary |
+|---|---|---|
+| MyDesk Founder Workspace | Active · P1 | Founder admission and PR merges reported; V1.1 dashboard/document workflows remain open. |
+| AV-Setup | Planning · P1 | Read-only preflight and deny-default role foundation; physical enrollment not implemented. |
+| SPIN V2 — Division Arcade | Active · P2 | Local play-money app source; V2 identity and release gates open. No real-money wagering or purchases. |
+| PhotoReview | Active · P1 | V3.2 deployment reported; public main README still describes V0.1 foundation. Resolve source/version drift. |
+| EchoVerse Radio | Active · P1 | Public V1 reported live; physical-device, DNS, account sync and CRM acceptance open. |
+| Lumina Card Studio | Active · P2 | V3.2 Signature source/install package reported delivered; clean install and print proof open. |
+| VCliq / Lenora Voss Agent Team | Active · P1 | Five-agent V1.1 reported merged; public default README describes a separate fictional character portfolio. Branch/source authority must be reconciled. |
+| AeroCoreOS Web Workspace Shell | Active · P0 | Live shell baseline reported; iframe/mobile and exact deployed SHA acceptance remain open. |
+
+**Additional candidate, not promoted to a confirmed standalone product:** Jumper is recorded as a P3 planning candidate because November 18 context identifies it as BytePad-derived, but no dedicated repository, independent workflow or canonical product record was found. Determine whether it is a separate app, a plugin/variant, or a prototype before promoting it.
+
+### Deliberate exclusions / deduplication
+
+- Founder Desk and MyDesk are one product record, not two.
+- Commerce API, Catalog Console and Work Orders are platform/service or product-support components already represented by canonical commerce, Store Console and AVCC Work Orders records.
+- aerocoreos-web is recorded as the Web Workspace Shell, separate from AeroCoreOS Continuum's FreeBSD runtime.
+- The Lenora Voss agent team is kept distinct from the fictional character portfolio described by the public default-branch README; source authority is not yet resolved.
+- No standalone EchoVerse Radio repository surfaced; the existing EchoVerse repository is a related platform source, not proof of a separate radio source repository.
+
+The product catalog now contains **85 records**. The historical October repository/runtime census remains unchanged; this straggler review did not re-run a full organization or live-host inventory.
