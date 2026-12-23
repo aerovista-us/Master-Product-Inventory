@@ -146,3 +146,7 @@ NXCore reports **76 top-level folders** under `/srv/Collab/mini.shops`. Complete
 5. Reconcile a final Notion query once the workspace's Query Data Source usage allowance is available again; updates to the existing board and individual pages were made, but a fresh full query was blocked by the provider limit.
 
 > Source names and filesystem state are evidence. They do not guarantee a functional, deployed, public, monetized or customer-approved application. The source report remains private.
+
+## December 23, 2026 taxonomy update
+
+The current portable catalog contains **77 product records across 8 families and 30 collections**. The original 25-collection taxonomy is the October 12, 2026 baseline; five collection groupings were added during the 90-day review to represent platform/infrastructure, developer tools, help/support, persona experiences and audio recovery. The dated historical product and folder counts above remain historical and should not be interpreted as a fresh runtime census.
