@@ -1495,64 +1495,105 @@
   "relationships": [
     {
       "from": "itemvista",
+      "from_type": "product",
       "type": "reuses_component",
-      "to": "photoreview",
-      "component": "photoreview-review-ui",
+      "to": "photoreview-review-ui",
+      "to_type": "component",
       "note": "ItemVista private repo includes synthetic-fixture PhotoReview browser UI; operational PhotoReview remains a separate project/source."
     },
     {
       "from": "photoreview",
-      "type": "shared_component_used_by",
+      "from_type": "product",
+      "type": "component_shared_with",
       "to": "itemvista",
+      "to_type": "product",
       "component": "photoreview-review-ui"
     },
     {
       "from": "aerocoreos-web-shell",
+      "from_type": "product",
       "type": "sibling_product_of",
       "to": "aerocoreos-continuum",
+      "to_type": "product",
       "note": "Web workspace shell and Continuum FreeBSD runtime are distinct products under AeroCoreOS."
     },
     {
       "from": "jumper-bytepad-derivative",
+      "from_type": "product",
       "type": "candidate_derived_from",
       "to": "bytepad",
+      "to_type": "product",
       "note": "Product boundary and source lineage not verified."
     },
     {
       "from": "echoverse-radio",
-      "type": "consumes_platform",
-      "to": "echoverse-platform",
+      "from_type": "product",
+      "type": "consumes_platform_api",
+      "to": "echoverse-catalog-api",
+      "to_type": "component",
       "note": "Uses shared EchoVerse catalog/audio authority; radio is a separate public listening experience."
     },
     {
       "from": "echoverse-android-player",
-      "type": "consumes_platform",
-      "to": "echoverse-platform",
+      "from_type": "product",
+      "type": "consumes_platform_api",
+      "to": "echoverse-catalog-api",
+      "to_type": "component",
       "note": "Native Android/Android Auto client; does not own catalog truth."
     },
     {
       "from": "aerovista-messenger-v6",
+      "from_type": "product",
       "type": "application_of",
       "to": "aerovista-command-center",
+      "to_type": "product",
       "note": "Shared account/identity and AVCC governance; messaging domain remains app-owned."
     },
     {
       "from": "vcliq-lenora-agent-team",
+      "from_type": "product",
       "type": "source_authority_unresolved",
       "to": "lenora-voss",
+      "to_type": "repository",
       "note": "Agent-team source branch must be distinguished from public character-portfolio default branch."
     },
     {
       "from": "aeroforge",
+      "from_type": "product",
       "type": "integrates_with",
       "to": "aerotrust",
+      "to_type": "product",
       "note": "Planned software-signing integration; not yet accepted."
     },
     {
       "from": "aerovista-help-center",
-      "type": "integrates_with",
+      "from_type": "product",
+      "type": "integrates_with_knowledge_source",
       "to": "aerovista-agent-skills-library",
+      "to_type": "knowledge_base",
       "note": "Approved V1.1/V1.2 help content integration; authorization boundary remains enforced."
+    }
+  ],
+  "components": [
+    {
+      "id": "photoreview-review-ui",
+      "type": "shared_ui_component",
+      "source_repositories": [
+        "itemvista"
+      ],
+      "note": "Synthetic-fixture reusable browser review UI extracted into ItemVista; not the private operational PhotoReview data or release."
+    },
+    {
+      "id": "echoverse-catalog-api",
+      "type": "platform_api",
+      "owner_product_id": "echoverse-platform-stabilization-release",
+      "note": "Shared catalog and streaming authority consumed by public Radio and native Android clients."
+    },
+    {
+      "id": "aerovista-agent-skills-library",
+      "type": "knowledge_base",
+      "source_url": "https://app.notion.com/p/43b2a204d0c481999d69edc99657807c",
+      "note": "Not a standalone app product; approved knowledge source integrated by Help Center."
     }
   ]
 }
