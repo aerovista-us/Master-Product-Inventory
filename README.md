@@ -27,6 +27,8 @@ This repository contains a **self-contained HTML report** generated from the lat
 - `assets/report.js`: Families and collections, nested EchoStories experiences, product filters, repository audit, runtime tables and CSV exports.
 - `data/catalog.js`: Portable inline-loadable snapshot (works with `file://`).
 - `data/catalog.json`: Machine-readable snapshot and audit inputs, with products grouped by family and collection.
+- `data/app-library-crosswalk.json`: Prepared product-to-AVCC-App-Library mapping manifest; AVCC app IDs remain null until a live read-only export.
+- `docs/AVCC-APP-LIBRARY-RECONCILIATION.md`: Safe read-only export, classification, dry-run and approval procedure.
 - `data/local-sources.json` and `data/local-sources.js`: Read-only local folder/edition source audit, built for offline use.
 - `docs/AUDIT.md`: GitHub source audit, source relationships and product acceptance gates.
 - `docs/DEPLOYMENTS.md`: NXCore Compose, Vercel and Firebase evidence at the prior 61-product checkpoint.
