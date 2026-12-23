@@ -1,0 +1,1558 @@
+{
+  "meta": {
+    "title": "AeroVista Product to AVCC Application Library Reconciliation Manifest",
+    "snapshot": "2026-12-23",
+    "product_count": 90,
+    "family_count": 8,
+    "collection_count": 30,
+    "canonical_product_id_field": "products[].id",
+    "notion_projects_data_source": "collection://794b7873-7d2d-41ca-9896-0432cd83e785",
+    "live_avcc_registry_status": "NOT_VERIFIED",
+    "live_registry_read_at": null,
+    "applied": false,
+    "warning": "Canonical Product ID is not assumed to equal AVCC App ID. App IDs, admission, visibility, capabilities and release references must be read from the live registry before mapping."
+  },
+  "products": [
+    {
+      "product_id": "aerocoreos-continuum",
+      "name": "AeroCoreOS Continuum",
+      "family": "Operations & Workspaces",
+      "collection": "Platform & Infrastructure",
+      "lifecycle": "Planning",
+      "priority": "P1",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/43f2a204d0c481699191e7091be1bf4b",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "isolated FreeBSD lab baseline; product gates open"
+    },
+    {
+      "product_id": "aerocoreos-web-shell",
+      "name": "AeroCoreOS Web Workspace Shell",
+      "family": "Operations & Workspaces",
+      "collection": "Platform & Infrastructure",
+      "lifecycle": "Active",
+      "priority": "P0",
+      "source_repositories": [
+        "aerocoreos-web"
+      ],
+      "notion_record_url": "https://app.notion.com/p/43f2a204d0c4811cb6f1ddc3d10bf599",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "live shell baseline reported; iframe/mobile and release provenance gates open"
+    },
+    {
+      "product_id": "aerodeck",
+      "name": "AeroDeck",
+      "family": "Operations & Workspaces",
+      "collection": "Workspace Builders",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c481bf8450e2ed25cd9eb4",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "NXCore container observed"
+    },
+    {
+      "product_id": "aeroforge",
+      "name": "AeroForge",
+      "family": "Operations & Workspaces",
+      "collection": "Developer Tools",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "source_repositories": [
+        "aeroforge"
+      ],
+      "notion_record_url": "https://app.notion.com/p/43f2a204d0c48189ae54cd52d6d58f43",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "development tests reported passed; permanent worker/release gates open"
+    },
+    {
+      "product_id": "aerotrust",
+      "name": "AeroTrust",
+      "family": "Investigations & Security",
+      "collection": "Platform & Infrastructure",
+      "lifecycle": "Planning",
+      "priority": "P1",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/43f2a204d0c481db907af6946d5a9706",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "tooling installed; custody and service reliability gates open"
+    },
+    {
+      "product_id": "aerovista-app-studio",
+      "name": "AeroVista App Studio",
+      "family": "Operations & Workspaces",
+      "collection": "Workspace Builders",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c481358dc6cb7a1af9f204",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "NXCore container observed"
+    },
+    {
+      "product_id": "aerovista-apparel-storefront-collections",
+      "name": "AeroVista Apparel Storefront & Collections",
+      "family": "Commerce & Retail",
+      "collection": "Flagship Commerce",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "source_repositories": [
+        "aerovista_apparel",
+        "store"
+      ],
+      "notion_record_url": "https://app.notion.com/3bc2a204d0c481daab41cd75cfd06d4b",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "aerovista-business-suite",
+      "name": "AeroVista Business Suite",
+      "family": "Operations & Workspaces",
+      "collection": "AeroCore Command & Business",
+      "lifecycle": "Planning",
+      "priority": "P2",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c481948e56f1aab93b1abb",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "NXCore container observed"
+    },
+    {
+      "product_id": "aerovista-command-center",
+      "name": "AeroVista Command Center (AVCC)",
+      "family": "Operations & Workspaces",
+      "collection": "AeroCore Command & Business",
+      "lifecycle": "Active",
+      "priority": "P0",
+      "source_repositories": [
+        "ACOS"
+      ],
+      "notion_record_url": "https://app.notion.com/p/43f2a204d0c481f0abb9e5eebb3d5582",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "founder sign-in verified; release gates open"
+    },
+    {
+      "product_id": "aerovista-daily-brief-builder",
+      "name": "AeroVista Daily Brief Builder",
+      "family": "Operations & Workspaces",
+      "collection": "Planning & Productivity",
+      "lifecycle": "On Hold",
+      "priority": "P3",
+      "source_repositories": [
+        "aerovista-daily-brief-builder"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c481ba8b88e59000cd33df",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "on hold"
+    },
+    {
+      "product_id": "aerovista-frontier-ptt",
+      "name": "AeroVista Frontier PTT",
+      "family": "Operations & Workspaces",
+      "collection": "Communications & Mobility",
+      "lifecycle": "On Hold",
+      "priority": "P3",
+      "source_repositories": [
+        "ptt"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c4817e8f43c7dd66f1678f",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "on hold"
+    },
+    {
+      "product_id": "aerovista-help-center",
+      "name": "AeroVista Help Center (Sites)",
+      "family": "Operations & Workspaces",
+      "collection": "Help & Support",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "source_repositories": [
+        "AeroVista-Help-Center"
+      ],
+      "notion_record_url": "https://app.notion.com/p/43f2a204d0c481fd95b0f52f18b3a852",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source tests and managed-browser preview passed; mobile/role tests open"
+    },
+    {
+      "product_id": "aerovista-messenger-v6",
+      "name": "AeroVista Messenger V6 Communication Assurance",
+      "family": "Operations & Workspaces",
+      "collection": "Communications & Mobility",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "source_repositories": [
+        "ACOS"
+      ],
+      "notion_record_url": "https://app.notion.com/p/42d2a204d0c48162a792c3a44442832c",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "production baseline active; V6 candidate gates open"
+    },
+    {
+      "product_id": "aerovista-operates",
+      "name": "AeroVista Operates",
+      "family": "Operations & Workspaces",
+      "collection": "AeroCore Command & Business",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "source_repositories": [
+        "AeroVista_operates"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3db2a204d0c48101a5ecd5f5ebc7ce77",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "bounded runtime acceptance reported"
+    },
+    {
+      "product_id": "aerovista-pitch-studio",
+      "name": "AeroVista Pitch Studio",
+      "family": "Creative Production",
+      "collection": "Sales & Presentation",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c48149bf5dd45e1bf7be71",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "NXCore container observed"
+    },
+    {
+      "product_id": "aerovista-social-engine",
+      "name": "AeroVista Social Engine",
+      "family": "Operations & Workspaces",
+      "collection": "Social & Marketing",
+      "lifecycle": "Planning",
+      "priority": "P2",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c48173981ece31063045ed",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "NXCore container observed"
+    },
+    {
+      "product_id": "art-localized-platform-creator-validation",
+      "name": "Art Localized Platform & Creator Validation",
+      "family": "Commerce & Retail",
+      "collection": "Creator & Custom Commerce",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "source_repositories": [
+        "artlocalized-api",
+        "aerovista-site"
+      ],
+      "notion_record_url": "https://app.notion.com/3bc2a204d0c481fbb575e9b2acb8deb2",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "ascension-awaits",
+      "name": "Ascension Awaits",
+      "family": "Publishing & Entertainment",
+      "collection": "Interactive Stories & Games",
+      "lifecycle": "Planning",
+      "priority": "P2",
+      "source_repositories": [
+        "aerovista-ascension-skyforge-restored-2026-08"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c48175b2b1c96b474e65f4",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "planning/prototype"
+    },
+    {
+      "product_id": "autobench",
+      "name": "AutoBench",
+      "family": "Operations & Workspaces",
+      "collection": "Workspace Builders",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [
+        "autobench"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c481f1bf91f3ee62ad2df7",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "av-portrait",
+      "name": "AV Portrait",
+      "family": "Commerce & Retail",
+      "collection": "Creator & Custom Commerce",
+      "lifecycle": "Planning",
+      "priority": "P2",
+      "source_repositories": [
+        "AV-Portrait"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c4816c909be8c489ea9706",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "planning/prototype"
+    },
+    {
+      "product_id": "av-setup",
+      "name": "AV-Setup — Universal Device Enrollment",
+      "family": "Operations & Workspaces",
+      "collection": "Platform & Infrastructure",
+      "lifecycle": "Planning",
+      "priority": "P1",
+      "source_repositories": [
+        "av-setup"
+      ],
+      "notion_record_url": "https://app.notion.com/p/43f2a204d0c4818c8228dfff7aaffe2b",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source foundation and Linux CI reported; physical enrollment unverified"
+    },
+    {
+      "product_id": "avcc-work-orders-mission-control",
+      "name": "AVCC Work Orders Mission Control",
+      "family": "Operations & Workspaces",
+      "collection": "AeroCore Command & Business",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c481d99d63eb106ef404c6",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "NXCore container observed"
+    },
+    {
+      "product_id": "blackindex",
+      "name": "BlackIndex",
+      "family": "Investigations & Security",
+      "collection": "Evidence & OSINT",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "source_repositories": [
+        "BlackIndex"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c481778581e4534483b256",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "local runtime HTTP and health observed"
+    },
+    {
+      "product_id": "bytecast-employee-home",
+      "name": "ByteCast — Employee Home",
+      "family": "Learning & Wellness",
+      "collection": "Training & Learning",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [
+        "bytecast"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c481e4b015c3d5998cb7ae",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "bytecorelite",
+      "name": "ByteCoreLite",
+      "family": "Investigations & Security",
+      "collection": "Field & Edge Devices",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [
+        "ByteCoreLite"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c481808fb3eabcc6104a6b",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "bytecorelite-connect",
+      "name": "ByteCoreLite-Connect",
+      "family": "Investigations & Security",
+      "collection": "Field & Edge Devices",
+      "lifecycle": "Planning",
+      "priority": "P3",
+      "source_repositories": [
+        "ByteCoreLite-Connect"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c48129bd09c32fec901831",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "planning/prototype"
+    },
+    {
+      "product_id": "bytepad",
+      "name": "BytePad",
+      "family": "Operations & Workspaces",
+      "collection": "Planning & Productivity",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [
+        "bytepad",
+        "bytepad-web",
+        "bytepad_studio"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c4813085afdac2dfb75e62",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "cda-fair-day",
+      "name": "CDA Fair Day",
+      "family": "Local & Community",
+      "collection": "AeroVista Local Utilities",
+      "lifecycle": "On Hold",
+      "priority": "P3",
+      "source_repositories": [
+        "cdafair"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c4816b9c8af1ba76f71be2",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "on hold"
+    },
+    {
+      "product_id": "cda-public-camera-hub",
+      "name": "CDA Public Camera Hub",
+      "family": "Local & Community",
+      "collection": "AeroVista Local Utilities",
+      "lifecycle": "Planning",
+      "priority": "P3",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c481c095b7e77977d8325c",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "Local source found"
+    },
+    {
+      "product_id": "cda-reading-adventure",
+      "name": "CDA Reading Adventure",
+      "family": "Local & Community",
+      "collection": "Community Learning",
+      "lifecycle": "Planning",
+      "priority": "P2",
+      "source_repositories": [
+        "cda-reading-adventure"
+      ],
+      "notion_record_url": "https://app.notion.com/3bc2a204d0c481d1ba19e793446a0614",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "planning/prototype"
+    },
+    {
+      "product_id": "cda-tonight",
+      "name": "CDA Tonight",
+      "family": "Local & Community",
+      "collection": "AeroVista Local Utilities",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [
+        "cdatonight"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c481248393d87e5ff88ba2",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "cindy-santi-apparel-storefront",
+      "name": "Cindy Santi Apparel Storefront",
+      "family": "Commerce & Retail",
+      "collection": "Client & Specialty Storefronts",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c481d1b97fdf3a818e931d",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "Local source found"
+    },
+    {
+      "product_id": "cupid-hud-adventure-builder",
+      "name": "Cupid HUD Adventure Builder",
+      "family": "Publishing & Entertainment",
+      "collection": "Interactive Stories & Games",
+      "lifecycle": "Planning",
+      "priority": "P3",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c481e8a4d8fe799f620461",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "Local source found"
+    },
+    {
+      "product_id": "cuts",
+      "name": "Cuts",
+      "family": "Creative Production",
+      "collection": "Audio & Media Tools",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c48153bdf5ec4fc282a263",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "NXCore container observed"
+    },
+    {
+      "product_id": "cyber-deck",
+      "name": "Cyber-Deck",
+      "family": "Operations & Workspaces",
+      "collection": "Planning & Productivity",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c4816ca77bc3df5310e9e0",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "NXCore container observed"
+    },
+    {
+      "product_id": "demandshift-co001",
+      "name": "DemandShift CO-001",
+      "family": "Operations & Workspaces",
+      "collection": "Workspace Builders",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "source_repositories": [
+        "DemandShift"
+      ],
+      "notion_record_url": "https://app.notion.com/p/43f2a204d0c481218b7cf9412efe72fe",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "private demo accepted; public release held"
+    },
+    {
+      "product_id": "echostory",
+      "name": "EchoStory",
+      "family": "EchoVerse & EchoStories",
+      "collection": "EchoStories",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [
+        "echostory"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c4810fa527cbd1081710f7",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "echovalentines-interactive-cards",
+      "name": "EchoValentines — Interactive Cards",
+      "family": "EchoVerse & EchoStories",
+      "collection": "EchoStories",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c48143b2f1ff0120ace135",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "Local source found"
+    },
+    {
+      "product_id": "echoverse-android-player",
+      "name": "EchoVerse Android Player & Android Auto",
+      "family": "EchoVerse & EchoStories",
+      "collection": "Audio & Media Tools",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/43f2a204d0c481529452fe2ec84a2bbd",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "native app and backend validation reported; physical-device/Android Auto acceptance pending"
+    },
+    {
+      "product_id": "echoverse-bytetag",
+      "name": "EchoVerse ByteTag",
+      "family": "EchoVerse & EchoStories",
+      "collection": "Audio Production Tools",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c481898396c84bef44f5e7",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "NXCore container observed"
+    },
+    {
+      "product_id": "echoverse-narrator-studio",
+      "name": "EchoVerse Narrator Studio",
+      "family": "EchoVerse & EchoStories",
+      "collection": "Audio Production Tools",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c4816e96bde0bbfcb3464d",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "NXCore container observed"
+    },
+    {
+      "product_id": "echoverse-phase-workstation",
+      "name": "EchoVerse Phase Workstation",
+      "family": "EchoVerse & EchoStories",
+      "collection": "Audio Production Tools",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "source_repositories": [
+        "phase"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3d22a204d0c4812c9866e4ecb93c4c75",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source merged and host response observed"
+    },
+    {
+      "product_id": "echoverse-platform-stabilization-release",
+      "name": "EchoVerse Platform Stabilization & Release",
+      "family": "EchoVerse & EchoStories",
+      "collection": "Music & Catalog",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "source_repositories": [
+        "echoverse",
+        "EchoVerse_Analyses"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3bc2a204d0c4814aa270f169c6ad36c5",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "echoverse-radio",
+      "name": "EchoVerse Radio",
+      "family": "EchoVerse & EchoStories",
+      "collection": "Audio & Media Tools",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "source_repositories": [
+        "echoverse"
+      ],
+      "notion_record_url": "https://app.notion.com/p/43f2a204d0c481dd8557c9c94ddfbc1a",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "public V1 reported live; account sync/CRM and device acceptance open"
+    },
+    {
+      "product_id": "echoverse-recovery-toolkit",
+      "name": "EchoVerse Recovery Toolkit",
+      "family": "EchoVerse & EchoStories",
+      "collection": "Audio Recovery & Production",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "source_repositories": [
+        "EchoVerse-Recovery-Toolkit"
+      ],
+      "notion_record_url": "https://app.notion.com/p/43f2a204d0c48166bad7e5112c6817ae",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "operational standby; reboot and known-track acceptance pending"
+    },
+    {
+      "product_id": "exif-lens",
+      "name": "EXIF Lens",
+      "family": "Investigations & Security",
+      "collection": "Evidence & OSINT",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [
+        "exif-lens-pages"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c481938d16d7dd1b00795a",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "fieldwatch",
+      "name": "FieldWatch",
+      "family": "Investigations & Security",
+      "collection": "Field & Edge Devices",
+      "lifecycle": "Planning",
+      "priority": "P3",
+      "source_repositories": [
+        "fieldwatch",
+        "pineapple-modules"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c481aea347e6e0a29e5832",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "planning/prototype"
+    },
+    {
+      "product_id": "firewatch-command-north-idaho",
+      "name": "FireWatch Command — North Idaho",
+      "family": "Local & Community",
+      "collection": "AeroVista Local Utilities",
+      "lifecycle": "Completed",
+      "priority": "P3",
+      "source_repositories": [
+        "AeroVista_FireWatch"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3bc2a204d0c481d8bc5ff0998381e270",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "completed launch assets evidenced"
+    },
+    {
+      "product_id": "guitar-studio",
+      "name": "Guitar Studio",
+      "family": "Creative Production",
+      "collection": "Audio & Media Tools",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c481499a87f911a3a9ddf2",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "NXCore container observed"
+    },
+    {
+      "product_id": "horizon-drone-tour-builder",
+      "name": "Horizon Drone Tour Builder",
+      "family": "Creative Production",
+      "collection": "Horizon Visual Production",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c4818abd39e1371156e1c4",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "NXCore container observed"
+    },
+    {
+      "product_id": "horizon-media-gallery",
+      "name": "Horizon Media Gallery",
+      "family": "Creative Production",
+      "collection": "Horizon Visual Production",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c4810cab1aec0a0f207c8b",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "NXCore container observed"
+    },
+    {
+      "product_id": "horizon-storefront",
+      "name": "Horizon Storefront",
+      "family": "Commerce & Retail",
+      "collection": "Horizon Commerce",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [
+        "horizon-storefront",
+        "store"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c4818fa806e4c7ba09760d",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "itemvista",
+      "name": "ItemVista — Visual Inventory Intelligence",
+      "family": "Investigations & Security",
+      "collection": "Evidence & OSINT",
+      "lifecycle": "Planning",
+      "priority": "P1",
+      "source_repositories": [
+        "itemvista"
+      ],
+      "notion_record_url": "https://app.notion.com/p/43f2a204d0c48103958fc4aa4ed2b39b",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "isolated fixture tests; production admission and migration not performed"
+    },
+    {
+      "product_id": "jumper-bytepad-derivative",
+      "name": "Jumper — BytePad-Derived App Candidate",
+      "family": "Operations & Workspaces",
+      "collection": "Planning & Productivity",
+      "lifecycle": "Planning",
+      "priority": "P3",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/43f2a204d0c4812f8b7bd71898697096",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "founder-reported candidate; source and independent product boundary unverified"
+    },
+    {
+      "product_id": "lake-day",
+      "name": "Lake Day",
+      "family": "Local & Community",
+      "collection": "AeroVista Local Utilities",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [
+        "lakeday"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c481c48825d8b65f78ec95",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "Vercel READY only"
+    },
+    {
+      "product_id": "lotscope-pondy-flats-feasibility-workbench",
+      "name": "LotScope / Pondy Flats Feasibility Workbench",
+      "family": "Operations & Workspaces",
+      "collection": "Workspace Builders",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "source_repositories": [
+        "lot-assessment",
+        "PondyFlats"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3cf2a204d0c4815c81b0c74e4d14793a",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "love-is-hard-learning-module",
+      "name": "Love Is Hard — Learning Module",
+      "family": "Learning & Wellness",
+      "collection": "Training & Learning",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [
+        "love-is-hard-public"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c481049b94e5511f7d5087",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "lumina-branding-kit-organizer",
+      "name": "Lumina Branding Kit Organizer",
+      "family": "Creative Production",
+      "collection": "Lumina Studio",
+      "lifecycle": "Planning",
+      "priority": "P2",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c4815eacaaf7972f3a03a7",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "NXCore container observed"
+    },
+    {
+      "product_id": "lumina-card-studio",
+      "name": "Lumina Card Studio",
+      "family": "Creative Production",
+      "collection": "Lumina Studio",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/43f2a204d0c481bf89eecfd9353deca3",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source/install package reported delivered; install and print acceptance open"
+    },
+    {
+      "product_id": "lumina-image-studio",
+      "name": "Lumina Image Studio",
+      "family": "Creative Production",
+      "collection": "Lumina Studio",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [
+        "lumina-image-studio"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c4816c99b6c7d78df62872",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "memory-mapping-v2",
+      "name": "Memory Mapping v2",
+      "family": "Operations & Workspaces",
+      "collection": "Planning & Productivity",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c481c58bcfdcbfde0cf09d",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "NXCore container observed"
+    },
+    {
+      "product_id": "moth-emporium",
+      "name": "Moth Emporium",
+      "family": "Commerce & Retail",
+      "collection": "Client & Specialty Storefronts",
+      "lifecycle": "Planning",
+      "priority": "P3",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c4815f88ccf35d616e1c4f",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "Local source found"
+    },
+    {
+      "product_id": "mydesk-founder-workspace",
+      "name": "MyDesk Founder Workspace",
+      "family": "Operations & Workspaces",
+      "collection": "AeroCore Command & Business",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "source_repositories": [
+        "founder_desk"
+      ],
+      "notion_record_url": "https://app.notion.com/p/42d2a204d0c48134be99d70bb387c6f7",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "founder admission and source merges reported; V1.1 workflow gates open"
+    },
+    {
+      "product_id": "nexus-browserworks",
+      "name": "Nexus BrowserWorks",
+      "family": "Operations & Workspaces",
+      "collection": "Developer Tools",
+      "lifecycle": "Planning",
+      "priority": "P2",
+      "source_repositories": [
+        "BrowserWorks"
+      ],
+      "notion_record_url": "https://app.notion.com/p/43f2a204d0c4812caf15eaeea256e132",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "repository foundation; product acceptance pending"
+    },
+    {
+      "product_id": "nightglass-osint-workbench",
+      "name": "Nightglass OSINT Workbench",
+      "family": "Investigations & Security",
+      "collection": "Evidence & OSINT",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "source_repositories": [
+        "nightglass"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3cf2a204d0c48112825ec7227f8ae861",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "northline-experience",
+      "name": "Northline Experience",
+      "family": "EchoVerse & EchoStories",
+      "collection": "EchoStories",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [
+        "northline"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c481b1ab23d3191cb5a844",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "nxcal",
+      "name": "NXCal",
+      "family": "Operations & Workspaces",
+      "collection": "Planning & Productivity",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c48120af7cc911270e6350",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "NXCore container observed"
+    },
+    {
+      "product_id": "nxcore-order-timer-board",
+      "name": "NXCore Order Timer Board",
+      "family": "Operations & Workspaces",
+      "collection": "Planning & Productivity",
+      "lifecycle": "Active",
+      "priority": "P3",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c4815bb577cb9c44cb2b91",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "NXCore container observed"
+    },
+    {
+      "product_id": "photoreview",
+      "name": "PhotoReview — Evidence Inspection",
+      "family": "Investigations & Security",
+      "collection": "Evidence & OSINT",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "source_repositories": [
+        "PhotoReview",
+        "itemvista"
+      ],
+      "notion_record_url": "https://app.notion.com/p/43f2a204d0c481189317ef537b5482c0",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "V3.2 deployment reported; public main documents V0.1 foundation; source drift unresolved"
+    },
+    {
+      "product_id": "prism-image-studio",
+      "name": "Prism Image Studio",
+      "family": "Creative Production",
+      "collection": "Lumina Studio",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [
+        "prism"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c481ddae28cbec6a04e0e4",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "profit-compass-management-intelligence",
+      "name": "Profit Compass Management Intelligence",
+      "family": "Operations & Workspaces",
+      "collection": "AeroCore Command & Business",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "source_repositories": [
+        "profit-compass-api"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3bc2a204d0c48126b281d6a6e5bf156c",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "bounded runtime acceptance reported"
+    },
+    {
+      "product_id": "request-lens",
+      "name": "Request Lens",
+      "family": "Investigations & Security",
+      "collection": "Evidence & OSINT",
+      "lifecycle": "Planning",
+      "priority": "P2",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c481189483f279eb151ace",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "planning/prototype"
+    },
+    {
+      "product_id": "rydesync-production-consolidation-launch-readiness",
+      "name": "RydeSync Production Consolidation & Launch Readiness",
+      "family": "Operations & Workspaces",
+      "collection": "Communications & Mobility",
+      "lifecycle": "Active",
+      "priority": "P0",
+      "source_repositories": [
+        "RydeSync"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3bc2a204d0c48153a4acc93c596210d4",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "bounded runtime acceptance reported"
+    },
+    {
+      "product_id": "seraphina-vale",
+      "name": "Seraphina Vale — The Violet Lantern",
+      "family": "Creative Production",
+      "collection": "Persona & Interactive Experiences",
+      "lifecycle": "Planning",
+      "priority": "P2",
+      "source_repositories": [
+        "Seraphina-Vale"
+      ],
+      "notion_record_url": "https://app.notion.com/p/43f2a204d0c48147b8a5db706f0a3275",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "candidate source and partial browser acceptance; V8.5 gate open"
+    },
+    {
+      "product_id": "shift-happens",
+      "name": "Shift Happens",
+      "family": "Learning & Wellness",
+      "collection": "Personal Growth",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c48163967bf359dadd1aac",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "NXCore container observed"
+    },
+    {
+      "product_id": "signal-reports-publishing",
+      "name": "Signal — Reports & Publishing",
+      "family": "Publishing & Entertainment",
+      "collection": "Signal & Reports",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "source_repositories": [
+        "signal"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c48124ad59e19c5fc62aeb",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "published output evidenced"
+    },
+    {
+      "product_id": "spin-division-arcade",
+      "name": "SPIN V2 — Division Arcade",
+      "family": "Publishing & Entertainment",
+      "collection": "Interactive Stories & Games",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [
+        "spin"
+      ],
+      "notion_record_url": "https://app.notion.com/p/43f2a204d0c4818a8a80e5a70a98667e",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "working browser app/source; V2 identity and release gates open"
+    },
+    {
+      "product_id": "split-stems-audio-separation",
+      "name": "Split-Stems Audio Separation",
+      "family": "EchoVerse & EchoStories",
+      "collection": "Audio Production Tools",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c481e6961bf3151d051dcd",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "Local source found"
+    },
+    {
+      "product_id": "store-console",
+      "name": "Store Console",
+      "family": "Commerce & Retail",
+      "collection": "Flagship Commerce",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [
+        "aerovista-catalog-console",
+        "av-store",
+        "store"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c48104b3b6d0e092eafaa7",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "style-atlas",
+      "name": "Style Atlas",
+      "family": "EchoVerse & EchoStories",
+      "collection": "Audio Production Tools",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c481948656c3c5b0c35746",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "summit-learning-2026",
+      "name": "Summit Learning — 2026",
+      "family": "Learning & Wellness",
+      "collection": "Training & Learning",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [
+        "Summit_Love_Is_Hard_Master_Package"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3bc2a204d0c4817197dce5be8cb58cac",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "the-rack",
+      "name": "The Rack",
+      "family": "Publishing & Entertainment",
+      "collection": "Vespera & Publications",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [
+        "the-rack",
+        "therack",
+        "comic_rack"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c481259b29ecd96de3130d",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "time-circuit-release-store-integration",
+      "name": "Time Circuit Release & Store Integration",
+      "family": "Publishing & Entertainment",
+      "collection": "Vespera & Publications",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "source_repositories": [
+        "time-circuit"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3d32a204d0c481c2b231e5bd4ce735c4",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "token-vault",
+      "name": "Token Vault — Local Credential Utility Candidate",
+      "family": "Investigations & Security",
+      "collection": "Evidence & OSINT",
+      "lifecycle": "Planning",
+      "priority": "P3",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/43f2a204d0c4818a9058d7cb937fe608",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "local demonstration reported; security controls and source authority unverified"
+    },
+    {
+      "product_id": "trustscope",
+      "name": "TrustScope",
+      "family": "Investigations & Security",
+      "collection": "Evidence & OSINT",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [
+        "trustscope"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c481c78702f057b337b006",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "vault-music-catalog",
+      "name": "Vault Music Catalog",
+      "family": "EchoVerse & EchoStories",
+      "collection": "Music & Catalog",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [
+        "vault-music-catalog"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3f62a204d0c481c88e58cb71a5e6493d",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "vcliq-lenora-agent-team",
+      "name": "VCliq / Lenora Voss Agent Team",
+      "family": "Operations & Workspaces",
+      "collection": "Developer Tools",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "source_repositories": [
+        "lenora-voss"
+      ],
+      "notion_record_url": "https://app.notion.com/p/43f2a204d0c48152a9dac07764084085",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "V1.1 agent source reported merged; follow-up gates open; public default branch has separate character portfolio"
+    },
+    {
+      "product_id": "vespera-publication-engine",
+      "name": "Vespera Publication Engine",
+      "family": "Publishing & Entertainment",
+      "collection": "Vespera & Publications",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [
+        "mag",
+        "aerovista-vespera-restored-2026-08"
+      ],
+      "notion_record_url": "https://app.notion.com/p/3bc2a204d0c481d5a3dad60fdc228295",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "source or historical evidence"
+    },
+    {
+      "product_id": "vespera-publishing-studio",
+      "name": "Vespera Publishing Studio",
+      "family": "Publishing & Entertainment",
+      "collection": "Vespera & Publications",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/3f72a204d0c48122b703d030e4620c25",
+      "aliases": [],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "NXCore container observed"
+    },
+    {
+      "product_id": "workbarter-v2",
+      "name": "WorkBarter V2 Ledger and Clearing House",
+      "family": "Operations & Workspaces",
+      "collection": "Workspace Builders",
+      "lifecycle": "Active",
+      "priority": "P0",
+      "source_repositories": [],
+      "notion_record_url": "https://app.notion.com/p/42d2a204d0c48120a0dce9afd17e1d47",
+      "aliases": [
+        "WorkBarter V2 Ledger & Clearing House"
+      ],
+      "avcc_app_id": null,
+      "registry_mapping_status": "unmapped_until_live_export",
+      "registry_state": "not_verified",
+      "evidence_tier": "staging candidate; production privacy gate open"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "itemvista",
+      "type": "reuses_component",
+      "to": "photoreview",
+      "component": "photoreview-review-ui",
+      "note": "ItemVista private repo includes synthetic-fixture PhotoReview browser UI; operational PhotoReview remains a separate project/source."
+    },
+    {
+      "from": "photoreview",
+      "type": "shared_component_used_by",
+      "to": "itemvista",
+      "component": "photoreview-review-ui"
+    },
+    {
+      "from": "aerocoreos-web-shell",
+      "type": "sibling_product_of",
+      "to": "aerocoreos-continuum",
+      "note": "Web workspace shell and Continuum FreeBSD runtime are distinct products under AeroCoreOS."
+    },
+    {
+      "from": "jumper-bytepad-derivative",
+      "type": "candidate_derived_from",
+      "to": "bytepad",
+      "note": "Product boundary and source lineage not verified."
+    },
+    {
+      "from": "echoverse-radio",
+      "type": "consumes_platform",
+      "to": "echoverse-platform",
+      "note": "Uses shared EchoVerse catalog/audio authority; radio is a separate public listening experience."
+    },
+    {
+      "from": "echoverse-android-player",
+      "type": "consumes_platform",
+      "to": "echoverse-platform",
+      "note": "Native Android/Android Auto client; does not own catalog truth."
+    },
+    {
+      "from": "aerovista-messenger-v6",
+      "type": "application_of",
+      "to": "aerovista-command-center",
+      "note": "Shared account/identity and AVCC governance; messaging domain remains app-owned."
+    },
+    {
+      "from": "vcliq-lenora-agent-team",
+      "type": "source_authority_unresolved",
+      "to": "lenora-voss",
+      "note": "Agent-team source branch must be distinguished from public character-portfolio default branch."
+    },
+    {
+      "from": "aeroforge",
+      "type": "integrates_with",
+      "to": "aerotrust",
+      "note": "Planned software-signing integration; not yet accepted."
+    },
+    {
+      "from": "aerovista-help-center",
+      "type": "integrates_with",
+      "to": "aerovista-agent-skills-library",
+      "note": "Approved V1.1/V1.2 help content integration; authorization boundary remains enforced."
+    }
+  ]
+}
