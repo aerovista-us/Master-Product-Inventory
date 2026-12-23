@@ -4,7 +4,7 @@
     "snapshot": "2026-12-23",
     "githubOwner": "aerovista-us",
     "repositoryCount": 176,
-    "productCount": 77,
+    "productCount": 86,
     "notionUrl": "https://app.notion.com/p/3f62a204d0c481e39d7ecec55dd67b48",
     "historicalCatalogDate": "2026-07-09T16:45:47Z",
     "historicalCatalogCount": 111,
@@ -21,7 +21,10 @@
       "90-day review (2026-09-24 through 2026-12-23): reconciled dated Notion project records, available GitHub repository metadata/README evidence, and recent project work records.",
       "New/updated product records distinguish source maturity, private demo acceptance, public publication authorization, and production/customer acceptance.",
       "Repository count (176), runtime project count (63), running container count (109), and Vercel project count (10) are retained as historical 2026-10-11/12 audit figures; they were not freshly enumerated in this review.",
-      "This review is not a full runtime, customer-browser, entitlement, billing, or production deployment audit. Missing evidence remains an open gate, not an assumed pass."
+      "This review is not a full runtime, customer-browser, entitlement, billing, or production deployment audit. Missing evidence remains an open gate, not an assumed pass.",
+      "Second-pass straggler review (2026-12-23): cross-checked November 24 comprehensive systems audit, December 5 portfolio update, Notion project records, and accessible GitHub repositories/README files for app workstreams omitted from the first 90-day pass.",
+      "Eight additional records added: MyDesk, AV-Setup, SPIN V2, PhotoReview, EchoVerse Radio, Lumina Card Studio, VCliq/Lenora Voss Agent Team, and AeroCoreOS Web Workspace Shell. Jumper is retained as a planning candidate pending source and product-boundary confirmation.",
+      "Internal services, source repositories and feature modules (e.g. Commerce API, Catalog Console, Work Orders, Account/Identity) are not duplicated as separate customer-facing products when already represented by a canonical product or platform record."
     ],
     "deploymentAuditDate": "2026-10-11",
     "runtimeProjects": 63,
@@ -32,7 +35,7 @@
     "reviewWindow": {
       "start": "2026-09-24",
       "end": "2026-12-23",
-      "scope": "90-day portfolio development review"
+      "scope": "90-day review plus straggler reconciliation"
     },
     "repositoryCountAsOf": "2026-10-12",
     "runtimeAuditAsOf": "2026-10-11"
@@ -51,6 +54,24 @@
       "notionUrl": "https://app.notion.com/p/3df2a204d0c4814aaa21c73c711b1582",
       "repos": [],
       "evidenceTier": "isolated FreeBSD lab baseline; product gates open",
+      "composeProjects": [],
+      "collection": "Platform & Infrastructure"
+    },
+    {
+      "id": "aerocoreos-web-shell",
+      "name": "AeroCoreOS Web Workspace Shell",
+      "family": "Operations & Workspaces",
+      "lifecycle": "Active",
+      "priority": "P0",
+      "summary": "Web workspace shell for app discovery, registered-app launch and shared identity handoff across AeroCoreOS. Separate from the Continuum FreeBSD runtime product.",
+      "evidence": "2026-11-24 comprehensive audit reports live shell baseline and hardened admission/registration source, with blank embedded-app iframe and mobile recovery defects still open. PR #2 in aerocoreos-web was open draft at that audit. No current deployed SHA or full app-admission matrix was verified in this pass. Repo: https://github.com/aerovista-us/aerocoreos-web. Notion: https://app.notion.com/p/3df2a204d0c4814aaa21c73c711b1582.",
+      "nextGate": "Reconcile canonical source and deployed SHA; test registered-app discovery, iframe launch, account handoff, role denial, mobile recovery, logout/revocation and multi-app isolation.",
+      "lastReviewed": "2026-12-23",
+      "notionUrl": "https://app.notion.com/p/3df2a204d0c4814aaa21c73c711b1582",
+      "repos": [
+        "aerocoreos-web"
+      ],
+      "evidenceTier": "live shell baseline reported; iframe/mobile and release provenance gates open",
       "composeProjects": [],
       "collection": "Platform & Infrastructure"
     },
@@ -365,6 +386,24 @@
       "evidenceTier": "planning/prototype",
       "composeProjects": [],
       "collection": "Creator & Custom Commerce"
+    },
+    {
+      "id": "av-setup",
+      "name": "AV-Setup — Universal Device Enrollment",
+      "family": "Operations & Workspaces",
+      "lifecycle": "Planning",
+      "priority": "P1",
+      "summary": "Owner-authorized, least-privilege device enrollment and role provisioning. Read-only Windows/Linux preflight and deny-default role manifests are the current foundation; privileged enrollment is not implemented.",
+      "evidence": "Notion record reviewed 2026-11-18: eight roles, read-only preflight scripts, four role-policy tests and Linux CI reported passing. Real Windows preflight, signed enrollment, AVCC identity admission, rollback and device lifecycle are not verified. Eight tasks were added as Pending to AVCC/Work Log. Repo: https://github.com/aerovista-us/av-setup. Notion: https://app.notion.com/p/41c2a204d0c4818f84f7c55da827e9e9.",
+      "nextGate": "Run physical Windows 11 preflight; then prove signed bootstrap, exact change preview, explicit approval, scoped grants, denial, revocation and rollback. No shared secrets or automatic privilege grants.",
+      "lastReviewed": "2026-12-23",
+      "notionUrl": "https://app.notion.com/p/41c2a204d0c4818f84f7c55da827e9e9",
+      "repos": [
+        "av-setup"
+      ],
+      "evidenceTier": "source foundation and Linux CI reported; physical enrollment unverified",
+      "composeProjects": [],
+      "collection": "Platform & Infrastructure"
     },
     {
       "id": "avcc-work-orders-mission-control",
@@ -760,6 +799,23 @@
       "collection": "Music & Catalog"
     },
     {
+      "id": "echoverse-radio",
+      "name": "EchoVerse Radio",
+      "family": "EchoVerse & EchoStories",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "summary": "Public EchoVerse listening experience with six-track player, installable PWA, visualizer, local favorites/playlists and backup/restore flow.",
+      "evidence": "2026-12-05 portfolio update reports public V1 live with six-track player, PWA, visualizer, local favorites/playlists and backup round trip. Account sync and CRM integration were candidate/mock-tested rather than live admission; mobile installation, DNS and inquiry delivery still required verification. No separate canonical repository was confirmed in this pass; related EchoVerse platform repository is https://github.com/aerovista-us/echoverse.",
+      "nextGate": "Verify public DNS and exact deployed SHA; test PWA install/playback on physical phones, offline behavior, local backup/restore, account-sync authorization and inquiry delivery.",
+      "lastReviewed": "2026-12-23",
+      "repos": [
+        "echoverse"
+      ],
+      "evidenceTier": "public V1 reported live; account sync/CRM and device acceptance open",
+      "composeProjects": [],
+      "collection": "Audio & Media Tools"
+    },
+    {
       "id": "echoverse-recovery-toolkit",
       "name": "EchoVerse Recovery Toolkit",
       "family": "EchoVerse & EchoStories",
@@ -908,6 +964,21 @@
       "collection": "Horizon Commerce"
     },
     {
+      "id": "jumper-bytepad-derivative",
+      "name": "Jumper — BytePad-Derived App Candidate",
+      "family": "Operations & Workspaces",
+      "lifecycle": "Planning",
+      "priority": "P3",
+      "summary": "Unpublished app development reported as derived from BytePad. Kept as a separate candidate record until its purpose, canonical source lineage and independent user workflow are confirmed.",
+      "evidence": "November 18, 2026 conversation context records Jeanette observing unpublished app development and the founder identifying Jumper as BytePad-derived. No dedicated Notion product page, canonical repository or independent release evidence surfaced in this pass. Do not count BytePad variants as separate products unless a distinct maintained workflow is demonstrated.",
+      "nextGate": "Locate the Jumper source and owner; determine whether it is a standalone product, a BytePad plugin/variant or an internal prototype. Promote from candidate only after unique scope and acceptance criteria are established.",
+      "lastReviewed": "2026-12-23",
+      "repos": [],
+      "evidenceTier": "founder-reported candidate; source and independent product boundary unverified",
+      "composeProjects": [],
+      "collection": "Planning & Productivity"
+    },
+    {
       "id": "lake-day",
       "name": "Lake Day",
       "family": "Local & Community",
@@ -981,6 +1052,21 @@
       "collection": "Lumina Studio"
     },
     {
+      "id": "lumina-card-studio",
+      "name": "Lumina Card Studio",
+      "family": "Creative Production",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "summary": "Card and print-design studio with Signature V3.2 source and install package delivered; physical duplex print and live installation remain unverified.",
+      "evidence": "2026-12-05 AeroVista portfolio update reports Lumina Card Studio V3.2 Signature source and install package delivered. No standalone canonical repository was identified in this pass; possible relationship to Lumina Production Workspace and Lumina Image Studio requires source ownership confirmation.",
+      "nextGate": "Locate canonical repository and package SHA; test clean installation, saved-project portability, export dimensions/color/duplex output and physical print proof before treating the release as accepted.",
+      "lastReviewed": "2026-12-23",
+      "repos": [],
+      "evidenceTier": "source/install package reported delivered; install and print acceptance open",
+      "composeProjects": [],
+      "collection": "Lumina Studio"
+    },
+    {
       "id": "lumina-image-studio",
       "name": "Lumina Image Studio",
       "family": "Creative Production",
@@ -1036,6 +1122,24 @@
       ],
       "family": "Commerce & Retail",
       "collection": "Client & Specialty Storefronts"
+    },
+    {
+      "id": "mydesk-founder-workspace",
+      "name": "MyDesk Founder Workspace",
+      "family": "Operations & Workspaces",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "summary": "Personalized office for each authenticated AeroVista principal, with a privileged founder preset. Current scope includes founder admission, role-scoped workspace and planned executive dashboard/document tools.",
+      "evidence": "Canonical Notion product record reviewed 2026-12-05: founder login confirmed; admission and record-write registration PRs #242, #245 and #246 reported merged. Executive dashboard and document workspace V1.1 remain proposed, and independent release/browser acceptance is still required. Repository README says loopback-only synthetic preview; no public Pages or sensitive data until authenticated acceptance. Repo: https://github.com/aerovista-us/founder_desk. Notion: https://app.notion.com/p/42d2a204d0c48134be99d70bb387c6f7.",
+      "nextGate": "Verify immutable release SHA and authenticated browser flows for founder and non-founder principals; validate document isolation, record writes, mailbox preview and recovery before broad admission.",
+      "lastReviewed": "2026-12-23",
+      "notionUrl": "https://app.notion.com/p/42d2a204d0c48134be99d70bb387c6f7",
+      "repos": [
+        "founder_desk"
+      ],
+      "evidenceTier": "founder admission and source merges reported; V1.1 workflow gates open",
+      "composeProjects": [],
+      "collection": "AeroCore Command & Business"
     },
     {
       "id": "nexus-browserworks",
@@ -1126,6 +1230,23 @@
         "nxcore-order-timer-board"
       ],
       "collection": "Planning & Productivity"
+    },
+    {
+      "id": "photoreview",
+      "name": "PhotoReview — Evidence Inspection",
+      "family": "Investigations & Security",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "summary": "Evidence-backed photographic inspection and fire-loss review workflow with project-scoped photo records, annotations, review queues and evidence history.",
+      "evidence": "2026-12-05 portfolio update reports PhotoReview V3.2 deployed with protected APIs, queues and evidence history; reviewer provisioning, duplicate/model reconciliation, valuation and insurer eligibility remained open. Public GitHub README currently describes a V0.1 local-first SQLite foundation and V0.2–V1.0 roadmap. This is a source/version discrepancy requiring reconciliation, not proof that V3.2 is reproducible from public main. Repo: https://github.com/aerovista-us/PhotoReview.",
+      "nextGate": "Identify the exact deployed V3.2 source/release SHA and reconcile it with public main; test reviewer roles, project isolation, revision conflicts, evidence history, backup/restore and claim/valuation decision controls.",
+      "lastReviewed": "2026-12-23",
+      "repos": [
+        "PhotoReview"
+      ],
+      "evidenceTier": "V3.2 deployment reported; public main documents V0.1 foundation; source drift unresolved",
+      "composeProjects": [],
+      "collection": "Evidence & OSINT"
     },
     {
       "id": "prism-image-studio",
@@ -1256,6 +1377,23 @@
       "evidenceTier": "published output evidenced",
       "composeProjects": [],
       "collection": "Signal & Reports"
+    },
+    {
+      "id": "spin-division-arcade",
+      "name": "SPIN V2 — Division Arcade",
+      "family": "Publishing & Entertainment",
+      "lifecycle": "Active",
+      "priority": "P2",
+      "summary": "Division-themed browser arcade and play-money slot-cabinet experience with multiple branded games, mobile controls and locally persisted credits. No real-money wagering, purchases or cash-value credits.",
+      "evidence": "2026-11-24 portfolio audit identifies SPIN V2 division arcade and identity staging PR #1 as open draft; founder-only identity canary #235 also open draft. Public repository README documents a local/offline play-money cabinet with no purchases or outside links. Identity admission and controlled release are not accepted. Repo: https://github.com/aerovista-us/spin.",
+      "nextGate": "Reconcile current main versus V2 branch, test mobile/accessibility and local persistence, verify no purchase/cash-value paths, and complete explicit identity grants/denials before any wider distribution.",
+      "lastReviewed": "2026-12-23",
+      "repos": [
+        "spin"
+      ],
+      "evidenceTier": "working browser app/source; V2 identity and release gates open",
+      "composeProjects": [],
+      "collection": "Interactive Stories & Games"
     },
     {
       "id": "split-stems-audio-separation",
@@ -1407,6 +1545,23 @@
       "evidenceTier": "source or historical evidence",
       "composeProjects": [],
       "collection": "Music & Catalog"
+    },
+    {
+      "id": "vcliq-lenora-agent-team",
+      "name": "VCliq / Lenora Voss Agent Team",
+      "family": "Operations & Workspaces",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "summary": "Five-agent orchestration and approval-gated development workflow associated with Lenora Voss. Distinct from the fictional Lenora Voss character portfolio in the public repository README.",
+      "evidence": "2026-11-24 portfolio audit reports five-agent V1.1 merged in lenora-voss; V1.2–V1.4 AVCC preview, Forge isolated worktrees, Aegis independent review and CI remained open drafts. Public default-branch README describes a fictional character portfolio, so the agent-team branch/source authority must be reconciled before product release claims. Repo: https://github.com/aerovista-us/lenora-voss.",
+      "nextGate": "Identify canonical agent-team branch and exact merged SHA; prove isolated worktrees, scoped AVCC task reads, explicit human approval for writes, Aegis review, audit trail and safe failure/recovery.",
+      "lastReviewed": "2026-12-23",
+      "repos": [
+        "lenora-voss"
+      ],
+      "evidenceTier": "V1.1 agent source reported merged; follow-up gates open; public default branch has separate character portfolio",
+      "composeProjects": [],
+      "collection": "Developer Tools"
     },
     {
       "id": "vespera-publication-engine",
