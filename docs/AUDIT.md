@@ -160,3 +160,29 @@ To reconcile again: query Notion Products, enumerate GitHub owner repositories, 
 **Audit owner:** AeroVista / Master Product Inventory  
 **Prepared:** 2026-10-11  
 **Reference:** `data/catalog.json` supplies all machine-readable rows and detailed product notes.
+
+## 90-day portfolio review — 2026-12-23
+
+Review window: **2026-09-24 through 2026-12-23**.
+
+The portable product catalog now contains 77 records. Ten current workstreams were added: AeroVista Command Center, WorkBarter V2, DemandShift CO-001, AeroCoreOS Continuum, AeroVista Help Center, Nexus BrowserWorks, Seraphina Vale, EchoVerse Recovery Toolkit, AeroForge and AeroTrust. Existing Ascension Awaits, RydeSync/Messenger and Summit Learning records were refreshed with later project evidence.
+
+### Material status distinctions
+
+- **WorkBarter V2:** staging candidate; production participant isolation and ledger reconciliation remain P0.
+- **DemandShift CO-001:** isolated private demo accepted on NXCore Mini; no public route, customer data, payments or collaborator access authorized.
+- **AeroCoreOS Continuum:** FreeBSD 15.1 lab baseline and ZFS snapshots recorded; Native Agent/Go Runtime Manager and product acceptance remain open.
+- **AeroVista Help Center:** V1.2 source has 30 guides and reported syntax/catalog/browser preview checks; mobile device, Notion role-denial and deployment acceptance remain open.
+- **AeroVista Command Center:** founder sign-in verified and Welcome/release work advanced; final deployed SHA, lifecycle transitions and release evidence remain separate gates.
+- **EchoVerse Recovery Toolkit:** V0.6 operational standby; reboot and known-track listening/checksum acceptance remain open.
+- **AeroForge:** development validation reported green; permanent worker and release gates remain open.
+- **AeroTrust:** step-ca/step-cli installed; custody, encrypted backup/restore, unattended service and reboot proof remain open.
+- **Nexus BrowserWorks / Seraphina Vale:** source and candidate development are in progress; do not infer production release from branch work or partial browser smoke tests.
+- **Ascension Awaits:** tracked as a project; creative/specification work does not establish a released game.
+
+### Review limits
+
+The repository count (176), local-source folder count (76), Compose project count (63), running-container count (109), Vercel project count (10), Firebase source-configured targets (2), and runtime audit date remain the October 11/12 baseline. They were not re-enumerated during this review. The 90-day review is a portfolio-record reconciliation, not a comprehensive fresh audit of every product's live runtime, customer workflow, authorization, billing, physical-device behavior or production release.
+
+The full product records remain in `data/catalog.js` and `data/catalog.json`. This report remains a dated decision-support snapshot; Notion Projects and canonical product repositories remain the authorities.
+
