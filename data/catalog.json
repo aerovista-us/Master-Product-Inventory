@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "AeroVista Master Product Inventory",
-    "snapshot": "2026-10-12",
+    "snapshot": "2026-12-23",
     "githubOwner": "aerovista-us",
     "repositoryCount": 176,
-    "productCount": 67,
+    "productCount": 77,
     "notionUrl": "https://app.notion.com/p/3f62a204d0c481e39d7ecec55dd67b48",
     "historicalCatalogDate": "2026-07-09T16:45:47Z",
     "historicalCatalogCount": 111,
@@ -17,16 +17,43 @@
       "Additional source-root classification of selected ambiguities on 2026-10-11; remaining Needs review rows are intentionally unresolved.",
       "NXCore Docker Compose direct read-only scan: running containers and Compose project names; no production UX or authorization acceptance.",
       "Vercel connected project enumeration and latest deployment snapshots; access-scoped team query denied 403, unscoped connection succeeded.",
-      "Firebase Hosting repository configuration only: live Firebase CLI unavailable on NXCore and no current release API authorization."
+      "Firebase Hosting repository configuration only: live Firebase CLI unavailable on NXCore and no current release API authorization.",
+      "90-day review (2026-09-24 through 2026-12-23): reconciled dated Notion project records, available GitHub repository metadata/README evidence, and recent project work records.",
+      "New/updated product records distinguish source maturity, private demo acceptance, public publication authorization, and production/customer acceptance.",
+      "Repository count (176), runtime project count (63), running container count (109), and Vercel project count (10) are retained as historical 2026-10-11/12 audit figures; they were not freshly enumerated in this review.",
+      "This review is not a full runtime, customer-browser, entitlement, billing, or production deployment audit. Missing evidence remains an open gate, not an assumed pass."
     ],
     "deploymentAuditDate": "2026-10-11",
     "runtimeProjects": 63,
     "runningContainers": 109,
     "vercelProjects": 10,
     "productFamilyCount": 8,
-    "productCollectionCount": 25
+    "productCollectionCount": 25,
+    "reviewWindow": {
+      "start": "2026-09-24",
+      "end": "2026-12-23",
+      "scope": "90-day portfolio development review"
+    },
+    "repositoryCountAsOf": "2026-10-12",
+    "runtimeAuditAsOf": "2026-10-11"
   },
   "products": [
+    {
+      "id": "aerocoreos-continuum",
+      "name": "AeroCoreOS Continuum",
+      "family": "Operations & Workspaces",
+      "lifecycle": "Planning",
+      "priority": "P1",
+      "summary": "AeroCoreOS hosted/hybrid/native platform direction with an isolated FreeBSD 15.1 lab baseline and a bounded Native Agent/Go Runtime Manager development track. Infrastructure preview, not a customer-ready operating system.",
+      "evidence": "2026-12-15 to 2026-12-18 project work: FreeBSD 15.1-RELEASE guest installed as continuum-lab01; glyph/wheel access, encrypted ZFS and SSH verified; baseline bectl/ZFS snapshots recorded. CONT-004 recovery of Native Agent V0.0.1 and isolated Go Runtime Manager work is in progress. Strict JSON validation, identity binding, timeouts, failure handling and read-only runtime discovery are required. No host packages or reboot authorized for that slice; no production/customer deployment acceptance. Tooling record: https://app.notion.com/p/3df2a204d0c4814aaa21c73c711b1582.",
+      "nextGate": "Reconcile canonical source authority; recover and hash-verify Native Agent V0.0.1; test Go manager validation, identity binding, timeouts and failure modes; preserve guest snapshots; complete build, login, sync, recovery and release gates before promotion.",
+      "lastReviewed": "2026-12-23",
+      "notionUrl": "https://app.notion.com/p/3df2a204d0c4814aaa21c73c711b1582",
+      "repos": [],
+      "evidenceTier": "isolated FreeBSD lab baseline; product gates open",
+      "composeProjects": [],
+      "collection": "Platform & Infrastructure"
+    },
     {
       "id": "aerodeck",
       "name": "AeroDeck",
@@ -44,6 +71,38 @@
         "aerodeck"
       ],
       "collection": "Workspace Builders"
+    },
+    {
+      "id": "aeroforge",
+      "name": "AeroForge",
+      "family": "Operations & Workspaces",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "summary": "Resource-conscious GitHub workflow intelligence and local static validation pipeline. Read-only repository/workflow inspection, bounded local worker and evidence receipts; arbitrary execution disabled by default.",
+      "evidence": "2026-12 project context reports CI green and V0.3.3 Failure Assurance development tests passed; repository README documents no active GitHub Actions automation, read-only ForgeBudget/ForgeBridge and a guarded local ForgeRunner. Permanent worker, branch-protection and release acceptance remain separate. Public repo: https://github.com/aerovista-us/aeroforge.",
+      "nextGate": "Complete permanent dedicated worker admission, resource/swap-pressure protections, branch-protection acceptance and signed release evidence; preserve no-production-credentials and no-arbitrary-shell defaults.",
+      "lastReviewed": "2026-12-23",
+      "repos": [
+        "aeroforge"
+      ],
+      "evidenceTier": "development tests reported passed; permanent worker/release gates open",
+      "composeProjects": [],
+      "collection": "Developer Tools"
+    },
+    {
+      "id": "aerotrust",
+      "name": "AeroTrust",
+      "family": "Investigations & Security",
+      "lifecycle": "Planning",
+      "priority": "P1",
+      "summary": "AeroVista certificate authority and signing foundation using step-ca and step-cli, intended to support internal TLS, software signing and document signing.",
+      "evidence": "2026-12 project record identifies step-cli 0.31.0 and step-ca 0.30.2 installed; offline-root custody, encrypted backup/restore, service-account migration, unattended startup, reboot verification and integrations remain in the controlled maintenance plan. No production CA cutover or signing integration acceptance claimed.",
+      "nextGate": "Complete encrypted backup and restore drill, offline-root custody, service identity, unattended startup/reboot proof, then controlled staging issuer and integration acceptance with rollback.",
+      "lastReviewed": "2026-12-23",
+      "repos": [],
+      "evidenceTier": "tooling installed; custody and service reliability gates open",
+      "composeProjects": [],
+      "collection": "Platform & Infrastructure"
     },
     {
       "id": "aerovista-app-studio",
@@ -104,6 +163,24 @@
       "collection": "AeroCore Command & Business"
     },
     {
+      "id": "aerovista-command-center",
+      "name": "AeroVista Command Center (AVCC)",
+      "family": "Operations & Workspaces",
+      "lifecycle": "Active",
+      "priority": "P0",
+      "summary": "Canonical AeroVista operating workspace for projects, tasks, clients, invoices, calendar, identity and governed app access. Founder sign-in and core navigation/finance visibility have been verified; release and workflow closure remains in progress.",
+      "evidence": "2026-12-20 to 2026-12-22 work record: founder sign-in verified; Welcome V1 and permission-filtered app catalog work order advanced; Release Board approximately 95% complete. Website replacement PR #19 passed isolated checks and guarded promotion was authorized with rollback, but this inventory does not claim a final production promotion without deployment readback. Historical Notion operating record: https://app.notion.com/p/3bc2a204d0c4812085b3e6192219e3eb.",
+      "nextGate": "Verify canonical source/deployed SHA, Welcome Manager, role-filtered catalog, invoice/release state transitions, project/task close actions, audit evidence and rollback-ready production release.",
+      "lastReviewed": "2026-12-23",
+      "notionUrl": "https://app.notion.com/p/3bc2a204d0c4812085b3e6192219e3eb",
+      "repos": [
+        "aerovista-command-center"
+      ],
+      "evidenceTier": "founder sign-in verified; release gates open",
+      "composeProjects": [],
+      "collection": "AeroCore Command & Business"
+    },
+    {
       "id": "aerovista-daily-brief-builder",
       "name": "AeroVista Daily Brief Builder",
       "family": "Operations & Workspaces",
@@ -138,6 +215,23 @@
       "evidenceTier": "on hold",
       "composeProjects": [],
       "collection": "Communications & Mobility"
+    },
+    {
+      "id": "aerovista-help-center",
+      "name": "AeroVista Help Center (Sites)",
+      "family": "Operations & Workspaces",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "summary": "Static, user-facing self-help and troubleshooting guide for AeroVista apps. V1.2 has 30 guides across eight apps, guided steps, search, resolved/blocked history and copy/download support summaries.",
+      "evidence": "Private repository README reports V1.1 and V1.2 syntax/catalog tests and managed-browser preview checks passed; preserves 18 original guides and local progress IDs, then expands to 30 guides. Feedback and escalation remain user-mediated; AVCC handoff is not a ticket API. Audience filters are navigation, not authorization; only shareable high-level guidance is included. No separate public deployment or live account authorization acceptance is claimed. Repo: https://github.com/aerovista-us/AeroVista-Help-Center.",
+      "nextGate": "Run mobile viewport/device QA, verify Notion role-denial behavior, confirm canonical launch URLs and app availability, and validate final ZIP/download bytes before any publication.",
+      "lastReviewed": "2026-12-23",
+      "repos": [
+        "AeroVista-Help-Center"
+      ],
+      "evidenceTier": "source tests and managed-browser preview passed; mobile/role tests open",
+      "composeProjects": [],
+      "collection": "Help & Support"
     },
     {
       "id": "aerovista-operates",
@@ -222,10 +316,10 @@
       "family": "Publishing & Entertainment",
       "lifecycle": "Planning",
       "priority": "P2",
-      "summary": "SkyForge narrative afterlife/reincarnation interactive game with Placement Office, Rolodex and earned Stat Generator spin economy.",
-      "evidence": "2026-10-11 portfolio reconciliation: Concept/gameplay specification and prelaunch creative assets advanced in project conversations. No verified commercial gameplay release or final product acceptance. Separate SkyForge studio brand from the individual game.\n2026-10-11 NXCore runtime: ascension-web Docker healthy in aerovista-workspaces; creative/story source can run without complete gameplay or paid product acceptance.",
-      "nextGate": "Document source/runtime evidence; close bounded next gate before marking accepted.",
-      "lastReviewed": "2026-10-11",
+      "summary": "SkyForge interactive afterlife/reincarnation game with Placement Office, Rolodex and earned Stat Generator spin economy. Tracked as a project in AVCC/ACOS; recent creative/spec and asset work does not establish a released or commercially accepted game.",
+      "evidence": "2026-12-22: founder requested reconciliation of the latest Ascension Awaits materials and creation of a tracked AVCC/ACOS project. Existing source/spec and creative assets remain planning/prototype evidence; no verified commercial gameplay release or final product acceptance. Separate SkyForge studio brand from the individual game.",
+      "nextGate": "Reconcile canonical source, latest assets and gameplay specification; create/verify AVCC project record and bounded acceptance slice before changing lifecycle.",
+      "lastReviewed": "2026-12-23",
       "notionUrl": "https://app.notion.com/3f62a204d0c48175b2b1c96b474e65f4",
       "repos": [
         "aerovista-ascension-skyforge-restored-2026-08"
@@ -534,6 +628,26 @@
       "collection": "Planning & Productivity"
     },
     {
+      "id": "demandshift-co001",
+      "name": "DemandShift CO-001",
+      "family": "Operations & Workspaces",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "summary": "Controlled Colorado pilot for demand and collaboration workflows. Private local demo v0.2 deployed and accepted on NXCore Mini; the public Pages prototype remains separate and public release is not authorized.",
+      "evidence": "2026-12-21 deployment record: isolated demo on NXCore Mini, loopback-only 127.0.0.1:18765, SQLite persistence/integrity and browser acceptance passed, synthetic/demo-only records, hardened container controls. Main remains at 7d5dc69d5bf7f3e987ee4117b86ec0c601f2869b; accepted pilot branch revision d8458f74db7fa5e2c405f8d3d950668b65b7fbba. No customer data, payments, public DNS, Cloudflare route or collaborator access. Notion: https://app.notion.com/p/43d2a204d0c481dea22ef42b2ff0ba53.",
+      "nextGate": "Keep demo isolated. Before any public route, confirm named operator identity, MFA and Access/JWT enforcement, customer/operator route separation, external deny/allow tests and explicit publication approval.",
+      "lastReviewed": "2026-12-23",
+      "notionUrl": "https://app.notion.com/p/43d2a204d0c481dea22ef42b2ff0ba53",
+      "repos": [
+        "DemandShift"
+      ],
+      "evidenceTier": "private demo accepted; public release held",
+      "composeProjects": [
+        "demandshift-co001-pilot"
+      ],
+      "collection": "Workspace Builders"
+    },
+    {
       "id": "echostory",
       "name": "EchoStory",
       "family": "EchoVerse & EchoStories",
@@ -644,6 +758,26 @@
         "echoverse_music_catalogvnx"
       ],
       "collection": "Music & Catalog"
+    },
+    {
+      "id": "echoverse-recovery-toolkit",
+      "name": "EchoVerse Recovery Toolkit",
+      "family": "EchoVerse & EchoStories",
+      "lifecycle": "Active",
+      "priority": "P1",
+      "summary": "Authorized legacy-device audio recovery, continuous capture, lossless export and session dashboard. V0.6 operational standby; not yet Operator Complete.",
+      "evidence": "2026-12-13 project record: persistent dashboard deployed, receiver lifecycle verified, source hashes match staged source; classic AirPlay capture produced a 77:40.89 recording with PCM/FLAC/MP3 exports and recognizable local playback. Reboot acceptance and known-track capture/listening review remain open; no production deployment authorized. Private repo: https://github.com/aerovista-us/EchoVerse-Recovery-Toolkit. Notion: https://app.notion.com/p/4352a204d0c481e98c64efc550b01f82.",
+      "nextGate": "Complete controlled reboot acceptance and a known-track capture through the installed receiver; verify export checksums/listening quality, clean-host acceptance, backup/restore and AVCC App Library registration.",
+      "lastReviewed": "2026-12-23",
+      "notionUrl": "https://app.notion.com/p/4352a204d0c481e98c64efc550b01f82",
+      "repos": [
+        "EchoVerse-Recovery-Toolkit"
+      ],
+      "evidenceTier": "operational standby; reboot and known-track acceptance pending",
+      "composeProjects": [
+        "echoverse-dashboard"
+      ],
+      "collection": "Audio Recovery & Production"
     },
     {
       "id": "exif-lens",
@@ -904,6 +1038,23 @@
       "collection": "Client & Specialty Storefronts"
     },
     {
+      "id": "nexus-browserworks",
+      "name": "Nexus BrowserWorks",
+      "family": "Operations & Workspaces",
+      "lifecycle": "Planning",
+      "priority": "P2",
+      "summary": "Least-privilege browser extension platform with independently installable products, shared non-privileged components, resumable queues and portable exports. Nexus Sidecar is the first vertical slice; DOM Studio and ByteContext remain planned.",
+      "evidence": "2026-12 repository README confirms platform goals and initial product definitions. Existing AeroVista DOM Bridge material is to be adapted only after isolated review; no credentials, session data or captured song inventories are to be included. Repo: https://github.com/aerovista-us/BrowserWorks.",
+      "nextGate": "Inspect the development branch and Sidecar implementation; verify manifest permissions, origin boundaries, storage/export behavior, CSP and browser acceptance before broad admission.",
+      "lastReviewed": "2026-12-23",
+      "repos": [
+        "BrowserWorks"
+      ],
+      "evidenceTier": "repository foundation; product acceptance pending",
+      "composeProjects": [],
+      "collection": "Developer Tools"
+    },
+    {
       "id": "nightglass-osint-workbench",
       "name": "Nightglass OSINT Workbench",
       "family": "Investigations & Security",
@@ -1038,10 +1189,10 @@
       "family": "Operations & Workspaces",
       "lifecycle": "Active",
       "priority": "P0",
-      "summary": "RydeSync production remains at 3190b5cb, release 2026-09-22.1. Browser acceptance remains valid; physical-device acceptance is still the completion gate and no newer source PR supersedes it.",
-      "evidence": "2026-09-26 reconciliation: preserve current production/browser acceptance. Remaining gate: installed-PWA refresh, overlapping authenticated sign-in, real permission recovery, two-device room lifecycle, physical touch, PTT over Wi-Fi/cellular/TURN, background audio, and multi-device music Resync.\n2026-10-11 NXCore runtime: rydesync Compose project and TURN service present; a RydeSync app container running healthy. Multi-device cellular/field QA remains a separate gate.",
-      "nextGate": "RydeSync Alpha.7 is field-usable across Account login, public guest join, realtime room presence and cellular WebRTC PTT. TURN fallback is server-verified and publicly reachable; exact forced-relay media selection remains optional diagnostic evidence. Canonical contracts/docs and cross-repository Git restore refs are established.",
-      "lastReviewed": "2026-10-11",
+      "summary": "RydeSync/Messenger communication platform advanced through V6.1 live release work; two-device PTT acceptance and external TURN evidence are tracked separately from remaining release, identity and quality gates.",
+      "evidence": "2026-12-08 project checkpoint: V6.1 live; rollback to V5.2 remains acceptable; two-device PTT acceptance and external TURN evidence recorded. UI improvements include collapsible panels, chat rename, contact images and unread state. Do not infer every identity/admission or device-quality gate is closed from the live release.",
+      "nextGate": "Reconcile V6.1 deployed SHA and rollback record; verify two-device PTT, external TURN, identity admission, reconnect/mobile behavior and controlled release evidence.",
+      "lastReviewed": "2026-12-23",
       "notionUrl": "https://app.notion.com/3bc2a204d0c48153a4acc93c596210d4",
       "repos": [
         "RydeSync"
@@ -1051,6 +1202,24 @@
         "rydesync"
       ],
       "collection": "Communications & Mobility"
+    },
+    {
+      "id": "seraphina-vale",
+      "name": "Seraphina Vale — The Violet Lantern",
+      "family": "Creative Production",
+      "lifecycle": "Planning",
+      "priority": "P2",
+      "summary": "Interactive symbolic-reflection persona with tarot journal, scene/asset studio, optional local AI gateway and a seven-stage character-creation roadmap. Development candidate; no public production release.",
+      "evidence": "2026-12-20 dossier records V5.4 CPU inference and gateway evidence, V5.0 persona engine, V4.6 convergence and Asset Studio browser smoke. V8.5 Character Creation Wizard work is a newer development request; do not infer that the seven-stage wizard or combined package is accepted. Real-model and broader browser/visual acceptance remain distinct. Private repo: https://github.com/aerovista-us/Seraphina-Vale. Notion: https://app.notion.com/p/43b2a204d0c481d7982dee11e4d2f3bf.",
+      "nextGate": "Inspect V8.4 and the private development branch; finish seven-stage wizard, package portability, branch convergence and automated/browser acceptance while preserving public V7.",
+      "lastReviewed": "2026-12-23",
+      "notionUrl": "https://app.notion.com/p/43b2a204d0c481d7982dee11e4d2f3bf",
+      "repos": [
+        "Seraphina-Vale"
+      ],
+      "evidenceTier": "candidate source and partial browser acceptance; V8.5 gate open",
+      "composeProjects": [],
+      "collection": "Persona & Interactive Experiences"
     },
     {
       "id": "shift-happens",
@@ -1153,10 +1322,10 @@
       "family": "Learning & Wellness",
       "lifecycle": "Active",
       "priority": "P2",
-      "summary": "Summit Learning remains active, but the Access Convergence v1 reference pilot is already complete/proven and must not be treated as unfinished work. Next action: define one bounded Summit product/completion gate from the current workspace/public-sales state, with the production access pilot retained as accepted platform evidence rather than reopened.",
-      "evidence": "2026-09-04 reconciliation: preserves the 2026-08-18 Access Convergence production close-out as completed evidence. Remove 'begin Account Templates v1' from Summit's active next-action framing because Account Templates has advanced independently through AT-1 merge and AT-2B review under AVCC/ACOS. Workspaces source preservation is also complete, so Summit's next milestone should be product-specific and bounded rather than another platform/access proof. Keep broader Summit work active; do not mark the whole project complete.",
-      "nextGate": "Access Convergence v1 Summit reference pilot completed: Firebase credential proof → Account handoff → native aerovista.us session → scoped AVCC ALLOW → governed scoped revoke → same authenticated session DENY / Access Required, with Lumina and global division.member remaining denied.",
-      "lastReviewed": "2026-09-04",
+      "summary": "Summit Learning remains active as the staff learning/onboarding experience. The Access Convergence reference pilot is complete/proven; current guided Start Here and ByteCast work are separate product slices.",
+      "evidence": "2026-12-05 portfolio update: interactive Start Here prototype includes route checkpoints, badges, local progress and resume; ByteCast PR #7 was reported open at that checkpoint. Mobile/keyboard and return-flow acceptance remain distinct. The Access Convergence v1 reference pilot was already complete in August and must not be reopened.",
+      "nextGate": "Verify current branch/PR status, mobile and keyboard accessibility, return-flow behavior and whether local-only progress is sufficient for the next bounded release.",
+      "lastReviewed": "2026-12-23",
       "notionUrl": "https://app.notion.com/3bc2a204d0c4817197dce5be8cb58cac",
       "repos": [
         "Summit_Love_Is_Hard_Master_Package"
@@ -1278,6 +1447,22 @@
         "vespera-publishing-studio"
       ],
       "collection": "Vespera & Publications"
+    },
+    {
+      "id": "workbarter-v2",
+      "name": "WorkBarter V2 Ledger & Clearing House",
+      "family": "Operations & Workspaces",
+      "lifecycle": "Active",
+      "priority": "P0",
+      "summary": "WorkBarter participant exchange and directional AeroVista ledger with unit balances, founder visibility and approval queue. Existing live baseline retained; V2 privacy/ledger candidate remains staged.",
+      "evidence": "2026-12-05 canonical project record: candidate privacy fix and ledger/approval flows reported in staging. Production participant isolation remains unverified. Existing work orders and entries must be reconciled before migration; requests without verified units are not booked transactions. Notion: https://app.notion.com/p/42d2a204d0c48120a0dce9afd17e1d47.",
+      "nextGate": "Prove authenticated participant visibility and cross-account denial, founder all-record visibility, positive/negative/more-information approval outcomes, durable transaction history and no data loss before promotion.",
+      "lastReviewed": "2026-12-23",
+      "notionUrl": "https://app.notion.com/p/42d2a204d0c48120a0dce9afd17e1d47",
+      "repos": [],
+      "evidenceTier": "staging candidate; production privacy gate open",
+      "composeProjects": [],
+      "collection": "Workspace Builders"
     }
   ],
   "repositories": [
@@ -4183,57 +4368,63 @@
   "recommendations": [
     {
       "priority": "P0",
-      "family": "Evidence",
-      "title": "Lifecycle is not production acceptance",
-      "description": "Show separate runtime and source proof; confirm core login, device, payment and safety gates independently."
+      "family": "Privacy & Ledger",
+      "title": "Prove WorkBarter production isolation",
+      "description": "Do not promote V2 until participant cross-account denial, founder visibility, approval outcomes and durable ledger reconciliation pass."
+    },
+    {
+      "priority": "P0",
+      "family": "AVCC",
+      "title": "Close the canonical release and workflow chain",
+      "description": "Verify deployed SHA, Welcome Manager, permission-filtered catalog, invoice/release transitions and project/task close evidence."
     },
     {
       "priority": "P1",
-      "family": "Commerce",
-      "title": "Close Square payment + catalog identities",
-      "description": "Apparel, Store Console and Horizon require reliable variation mappings, image routes, checkout and webhook test proof."
+      "family": "Pilot Governance",
+      "title": "Keep DemandShift private until access gates pass",
+      "description": "Private demo is accepted; public DNS, operator identity/MFA, Access/JWT and external route-denial tests require separate approval."
     },
     {
       "priority": "P1",
-      "family": "Identity",
-      "title": "Prove protected publication access",
-      "description": "Vespera and The Rack need positive and negative entitlement/revocation and direct static-file tests."
+      "family": "Platform",
+      "title": "Advance Continuum through isolated runtime acceptance",
+      "description": "Preserve FreeBSD baseline and prove Native Agent/Go manager contracts before any hosted or native customer claim."
     },
     {
       "priority": "P1",
-      "family": "Releases",
-      "title": "Close Phase and RydeSync field validation",
-      "description": "Phase Master Assembly needs actual live/PWA inspection; RydeSync needs affected physical-device acceptance."
+      "family": "Help & Support",
+      "title": "Finish Help Center role and mobile acceptance",
+      "description": "30-guide V1.2 source tests passed; verify mobile device behavior, Notion role denial and approved app links."
     },
     {
       "priority": "P1",
-      "family": "Investigations",
-      "title": "Stabilize field evidence chain",
-      "description": "BlackIndex Compose/Ollama acceptance; Nightglass provider verification and lawful case/dossier governance."
+      "family": "Communications",
+      "title": "Reconcile RydeSync V6.1 acceptance",
+      "description": "Confirm deployed SHA, two-device PTT, external TURN, identity admission and mobile/reconnect evidence."
+    },
+    {
+      "priority": "P1",
+      "family": "Audio",
+      "title": "Complete EchoVerse recovery reboot and known-track proof",
+      "description": "V0.6 dashboard is operational standby; do not call Operator Complete until reboot, known-track listening, checksums and restore pass."
+    },
+    {
+      "priority": "P1",
+      "family": "Security",
+      "title": "Complete AeroTrust custody and service reliability",
+      "description": "Encrypted backup/restore, offline root, service account and reboot verification precede production TLS/signing integrations."
+    },
+    {
+      "priority": "P2",
+      "family": "Developer Tools",
+      "title": "Harden AeroForge and BrowserWorks release boundaries",
+      "description": "Preserve read-only/default-off execution and least-privilege extension permissions; verify worker, branch protection and browser tests."
     },
     {
       "priority": "P2",
       "family": "Portfolio",
-      "title": "Consolidate duplicate source lines",
-      "description": "BytePad variants, Store Console + store, old Rack readers and platform shells need dependency audit before retirement."
-    },
-    {
-      "priority": "P2",
-      "family": "Discovery",
-      "title": "Qualify distinct content prototypes",
-      "description": "LegendballZ, holographic Collector Cards, Starchild, Field Guide and Billy's Big Adventure are source artifacts; product intent unresolved."
-    },
-    {
-      "priority": "P2",
-      "family": "Governance",
-      "title": "Refresh historical repo catalog",
-      "description": "The old GitHub governance snapshot has 111 entries dated July 9. The current scan includes 176."
-    },
-    {
-      "priority": "P3",
-      "family": "Lifecycle",
-      "title": "Review dormant utilities",
-      "description": "Daily Brief Builder, Frontier PTT and fair-season guides need explicit keep/merge/retire decisions."
+      "title": "Refresh the underlying repository and runtime census",
+      "description": "October 11/12 counts remain historical; run a new read-only GitHub, NXCore, Vercel and Firebase evidence pass before revising those totals."
     }
   ],
   "overlaps": [
