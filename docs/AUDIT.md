@@ -212,3 +212,21 @@ The follow-up pass reviewed the November 24 comprehensive systems audit, Decembe
 - No standalone EchoVerse Radio repository surfaced; the existing EchoVerse repository is a related platform source, not proof of a separate radio source repository.
 
 The product catalog now contains **86 records**. The historical October repository/runtime census remains unchanged; this straggler review did not re-run a full organization or live-host inventory.
+
+## Additional source-level stragglers — 2026-12-23
+
+A deeper pass through the December 4 status register, December 16 development summary, private ItemVista README and EchoVerse engineering records found three more entries:
+
+| Product | Classification | Evidence boundary |
+|---|---|---|
+| ItemVista — Visual Inventory Intelligence | Planning · P1 | Private repo V0.5 worker-development checkpoint; isolated fixture tests passed; production admission and case migration not performed. Shares a reusable PhotoReview UI but is a separate inventory app. |
+| EchoVerse Android Player & Android Auto | Active · P1 | Native Kotlin/Media3 app and backend test/build evidence recorded; physical Samsung/DHU and vehicle acceptance remain open. |
+| Token Vault | Planning candidate · P3 | Local token-management demo reported; source, secure-storage design and security acceptance not verified. |
+
+### Other items deliberately not counted as separate products
+
+- Guided Ascent is treated as a Summit Learning onboarding experience, not a separate application until it has independent product ownership and release boundaries.
+- StageDeck/Visualizer and Mini-Shop Player remain historical or component-level audio tooling references; no current canonical source or separate accepted workflow was established.
+- The ItemVista repository contains a synthetic-fixture PhotoReview UI package. It does not replace the private operational PhotoReview project or establish that the reported V3.2 deployed system can be reproduced from public source.
+
+The catalog now contains **89 records** including explicit candidate records. Counts include products and bounded app candidates; they do not represent 89 production-ready applications.
