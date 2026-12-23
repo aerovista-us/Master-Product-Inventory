@@ -2,7 +2,7 @@
 
 AeroVista-wide product intelligence, GitHub repository audit, NXCore Compose inspection and Vercel/Firebase hosting evidence.
 
-**Portfolio review (2026-12-23): 85 canonical product records in 8 families / 30 collections.** Historical infrastructure census retained separately: 76 NXCore mini.shops folders (2026-10-11), 176 GitHub repositories (2026-10-12), 63 Compose projects / 109 running containers (2026-10-11), 10 Vercel projects and 2 Firebase Hosting source-configured targets (not release enumeration).
+**Portfolio review (2026-12-23): 86 canonical product records in 8 families / 30 collections.** Historical infrastructure census retained separately: 76 NXCore mini.shops folders (2026-10-11), 176 GitHub repositories (2026-10-12), 63 Compose projects / 109 running containers (2026-10-11), 10 Vercel projects and 2 Firebase Hosting source-configured targets (not release enumeration).
 
 This repository contains a **self-contained HTML report** generated from the latest accessible AeroVista GitHub repository listing, the Notion canonical Projects product records, and curated GitHub evidence. The dashboard is intended for internal portfolio decisions, not proof that any unverified product is customer-ready.
 
