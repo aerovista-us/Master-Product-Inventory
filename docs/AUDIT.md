@@ -230,3 +230,13 @@ A deeper pass through the December 4 status register, December 16 development su
 - The ItemVista repository contains a synthetic-fixture PhotoReview UI package. It does not replace the private operational PhotoReview project or establish that the reported V3.2 deployed system can be reproduced from public source.
 
 The catalog now contains **89 records** including explicit candidate records. Counts include products and bounded app candidates; they do not represent 89 production-ready applications.
+
+## Canonical product identity and registry crosswalk — 2026-12-23
+
+- Stable product IDs are the immutable `products[].id` slugs in the inventory. IDs are not recycled; historical display-name variants are kept as aliases.
+- Reconciled the canonical Notion Projects data source (`collection://794b7873-7d2d-41ca-9896-0432cd83e785`) against the inventory. Created 20 missing Type=Product records, matched existing product rows, and retained Ascension Awaits as its existing Type=Project row rather than duplicating it.
+- WorkBarter's `&` versus `and` title difference is an alias to the same canonical ID.
+- Added AeroVista Messenger V6 as an inventory product because an existing Notion Type=Product row had no matching inventory entry.
+- Added explicit relationship edges for PhotoReview/ItemVista shared UI, AeroCoreOS shell/Continuum sibling products, Jumper/BytePad candidate lineage, EchoVerse Radio/Android platform consumption, AeroForge/AeroTrust planned signing integration, and the Lenora Voss source-authority discrepancy.
+- The Notion Projects database is the canonical portfolio registry. The live AVCC Application Library runtime is a separate operational registry and remains **NOT VERIFIED**. NXCore and NXCore-Mini were offline in Desktop Commander at the time of this audit. No live registry read/write, access grant, app activation, deployment, or production change was performed.
+- Expected result after Notion writes: 89 Type=Product records plus the existing Ascension Awaits Type=Project crosswalk; the catalog contains 90 product records including Messenger V6.
