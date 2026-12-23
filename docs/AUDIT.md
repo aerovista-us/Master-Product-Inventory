@@ -1,13 +1,13 @@
 # AeroVista Master Product Inventory — Audit Findings
 
-**Snapshot:** GitHub/hosting October 11, expanded local source/grouping audit October 12, 2026  
+**Snapshot:** October 11–12 infrastructure baseline with December 23, 2026 product identity and registry reconciliation  
 **Scope:** AeroVista-wide, not limited to Opt. Declassified  
 **Canonical tracker:** [Notion — Master Product Inventory](https://app.notion.com/p/3f62a204d0c481e39d7ecec55dd67b48)  
 **Source owner:** [aerovista-us on GitHub](https://github.com/aerovista-us)
 
 ## 1. Executive summary
 
-This audit inventoried **176 accessible GitHub repositories** under the linked AeroVista owner, including `Master-Product-Inventory`. The canonical Notion Projects database now contains **67 Type=Product records**, including six local-source additions from mini.shops. The preceding October 11 checkpoint had 61: 48 Active, 9 Planning, 3 On Hold, and 1 Completed. Six additions are three Active and three Planning, resulting in an expected count of 51 Active, 12 Planning, 3 On Hold, and 1 Completed; final provider query verification was blocked by the Notion usage limit. The GitHub-only checkpoint was 41; 20 additional independently named tools were located through NXCore Docker and Vercel. See [Runtime and Hosting Audit](DEPLOYMENTS.md) for the deployment snapshot.
+This audit inventoried **176 accessible GitHub repositories** under the linked AeroVista owner, including `Master-Product-Inventory`. The canonical Notion Projects database contains **89 Type=Product records as of December 23, 2026**, plus the existing Ascension Awaits Type=Project crosswalk. The October 12 baseline had 67 Type=Product records (the preceding October 11 checkpoint had 61): 48 Active, 9 Planning, 3 On Hold, and 1 Completed. Six additions are three Active and three Planning, resulting in an expected count of 51 Active, 12 Planning, 3 On Hold, and 1 Completed; final provider query verification was blocked by the Notion usage limit. The GitHub-only checkpoint was 41; 20 additional independently named tools were located through NXCore Docker and Vercel. See [Runtime and Hosting Audit](DEPLOYMENTS.md) for the deployment snapshot.
 
 **Do not interpret a portfolio Active label as production-ready.** Active means portfolio activity; deployment, paid checkout, private data access, user acceptance, device safety, print quality and operating evidence are independently gated. The source role of a repository is not a release status.
 
